@@ -1,5 +1,5 @@
 ## BTST / STBT Automated Scan Report
-- **Run Time (IST):** `2026-11-24 19:50:30`
+- **Run Time (IST):** `2026-11-25 01:49:46`
 - **India VIX:** `17.70`
 
 | Metric | Nifty 50 (`^NSEI`) | Bank Nifty (`^NSEBANK`) |
