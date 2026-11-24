@@ -1,6 +1,6 @@
 ## BTST / STBT Automated Scan Report
-- **Run Time (IST):** `2026-11-24 03:09:56`
-- **India VIX:** `17.32`
+- **Run Time (IST):** `2026-11-24 19:50:30`
+- **India VIX:** `17.70`
 
 | Metric | Nifty 50 (`^NSEI`) | Bank Nifty (`^NSEBANK`) |
 | :--- | :--- | :--- |
@@ -10,7 +10,7 @@
 | **CLV / Day Body / Late Surge** | `0.8%` / `-2.23%` / `-0.42%` | `0.6%` / `-3.72%` / `-0.68%` |
 | **Heavyweight Sync** | `10.3%` | `4.4%` |
 | **BTST Score & Signal** | **`-36.0 / 100`** — MODERATE STBT (Bearish) | **`-37.6 / 100`** — MODERATE STBT (Bearish) |
-| **Paper Trade Structure** | Bear Put Debit Spread (25350/25050 PE) (`108.78` pts) | Bear Put Debit Spread (62600/61300 PE) (`473.53` pts) |
+| **Paper Trade Structure** | Bear Put Debit Spread (25350/25050 PE) (`109.65` pts) | Bear Put Debit Spread (62600/61300 PE) (`477.41` pts) |
 | **Stop-Loss** | Break above 3:00-3:30 PM High (25,383.95) | Break above 3:00-3:30 PM High (62,745.20) |
 | **Morning Exit** | Book 50-100% at 9:15-9:20 AM gap-down open | Book 50-100% at 9:15-9:20 AM gap-down open |
 
