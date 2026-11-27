@@ -1,6 +1,6 @@
 {
-  "generated_at_ist": "2026-11-27T18:43:11.233163+05:30",
-  "india_vix": 16.55,
+  "generated_at_ist": "2026-11-28T00:39:48.979918+05:30",
+  "india_vix": 16.84,
   "indices": {
     "nifty_50": {
       "trade_id": "2026-11-27_NIFTY",
@@ -18,7 +18,7 @@
       "r_intra_pct": -0.9,
       "late_surge_pct": -0.27,
       "hw_sync_pct": 13.9,
-      "india_vix_entry": 16.55,
+      "india_vix_entry": 16.84,
       "exhaustion_flag": false,
       "exhaustion_warning": "No",
       "score": -42.2,
@@ -31,7 +31,7 @@
       "k_short": 25350.0,
       "dte_entry": 4,
       "lot_size": 75,
-      "entry_premium_pts": 92.88,
+      "entry_premium_pts": 93.43,
       "stop_loss": "Break above 3:00-3:30 PM High (25,628.60)",
       "stop_loss_level": 25628.6,
       "exit_rule": "Book 50-100% at 9:15-9:20 AM gap-down open",
@@ -86,7 +86,7 @@
       "r_intra_pct": -0.47,
       "late_surge_pct": -0.34,
       "hw_sync_pct": 9.0,
-      "india_vix_entry": 16.55,
+      "india_vix_entry": 16.84,
       "exhaustion_flag": false,
       "exhaustion_warning": "No",
       "score": -49.2,
@@ -99,7 +99,7 @@
       "k_short": 61800.0,
       "dte_entry": 15,
       "lot_size": 30,
-      "entry_premium_pts": 428.81,
+      "entry_premium_pts": 431.84,
       "stop_loss": "Break above 3:00-3:30 PM High (63,152.30)",
       "stop_loss_level": 63152.3,
       "exit_rule": "Book 50-100% at 9:15-9:20 AM gap-down open",
@@ -128,9 +128,9 @@
     }
   },
   "paper_trading_stats": {
-    "total_sessions_logged": 136,
+    "total_sessions_logged": 138,
     "settled_sessions": 136,
-    "open_sessions": 0,
+    "open_sessions": 2,
     "active_trades_taken": 86,
     "wins": 26,
     "losses": 60,

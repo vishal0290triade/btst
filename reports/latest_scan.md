@@ -1,6 +1,6 @@
 ## BTST / STBT Automated Scan Report
-- **Run Time (IST):** `2026-11-27 18:43:11`
-- **India VIX:** `16.55`
+- **Run Time (IST):** `2026-11-28 00:39:48`
+- **India VIX:** `16.84`
 
 | Metric | Nifty 50 (`^NSEI`) | Bank Nifty (`^NSEBANK`) |
 | :--- | :--- | :--- |
@@ -10,7 +10,7 @@
 | **CLV / Day Body / Late Surge** | `12.0%` / `-0.90%` / `-0.27%` | `8.3%` / `-0.47%` / `-0.34%` |
 | **Heavyweight Sync** | `13.9%` | `9.0%` |
 | **BTST Score & Signal** | **`-42.2 / 100`** — MODERATE STBT (Bearish) | **`-49.2 / 100`** — MODERATE STBT (Bearish) |
-| **Paper Trade Structure** | Bear Put Debit Spread (25600/25350 PE) (`92.88` pts) | Bear Put Debit Spread (63000/61800 PE) (`428.81` pts) |
+| **Paper Trade Structure** | Bear Put Debit Spread (25600/25350 PE) (`93.43` pts) | Bear Put Debit Spread (63000/61800 PE) (`431.84` pts) |
 | **Stop-Loss** | Break above 3:00-3:30 PM High (25,628.60) | Break above 3:00-3:30 PM High (63,152.30) |
 | **Morning Exit** | Book 50-100% at 9:15-9:20 AM gap-down open | Book 50-100% at 9:15-9:20 AM gap-down open |
 
@@ -21,7 +21,7 @@
 ---
 
 ## Paper Trading Cumulative Summary
-- **Retained Dataset:** `136` sessions (`136` settled, `0` open) — see [paper_trades.csv](paper_trades.csv) & [paper_trades_summary.md](paper_trades_summary.md)
+- **Retained Dataset:** `138` sessions (`136` settled, `2` open) — see [paper_trades.csv](paper_trades.csv) & [paper_trades_summary.md](paper_trades_summary.md)
 - **Active Trades Taken:** `86` (`26W / 60L`, **30.23%** win rate)
 - **Cumulative Option P&L:** **`₹-61,763.58`** (`-6.33%` avg ROI/trade)
 
@@ -29,6 +29,8 @@
 
 | Date | Index | Score | Structure | Entry Spot | Exit Open | Gap % | Option P&L (INR) | ROI % | Status |
 | :--- | :--- | ---: | :--- | ---: | ---: | ---: | ---: | ---: | :--- |
+| 2026-11-27 | Nifty 50 | -42.2 | Bear Put Debit Spread (25600/25350 PE) | 25,607.20 | - | - | - | - | OPEN |
+| 2026-11-27 | Bank Nifty | -49.2 | Bear Put Debit Spread (63000/61800 PE) | 63,040.90 | - | - | - | - | OPEN |
 | 2026-11-26 | Nifty 50 | +54.0 | Bull Call Debit Spread (25900/26250 CE) | 25,884.50 | 25,839.25 | -0.17% | ₹-2,003.88 | -21.23% | LOSS |
 | 2026-11-26 | Bank Nifty | -15.1 | Stay in Cash (no directional edge) | 63,535.30 | 63,339.85 | -0.31% | ₹+0.00 | +0.00% | NO_TRADE |
 | 2026-11-25 | Nifty 50 | +54.5 | Bull Call Debit Spread (25800/26150 CE) | 25,819.25 | 25,873.20 | +0.21% | ₹+684.26 | +6.75% | WIN |
@@ -42,5 +44,3 @@
 | 2026-11-18 | Nifty 50 | -14.1 | Stay in Cash (no directional edge) | 25,227.95 | 25,186.80 | -0.16% | ₹+0.00 | +0.00% | NO_TRADE |
 | 2026-11-18 | Bank Nifty | -2.3 | Stay in Cash (no directional edge) | 62,038.65 | 62,060.75 | +0.04% | ₹+0.00 | +0.00% | NO_TRADE |
 | 2026-11-17 | Nifty 50 | -4.1 | Stay in Cash (no directional edge) | 25,387.40 | 25,323.15 | -0.25% | ₹+0.00 | +0.00% | NO_TRADE |
-| 2026-11-17 | Bank Nifty | +50.0 | Slightly ITM Call (61700 CE) | 62,273.25 | 62,231.75 | -0.07% | ₹-2,996.19 | -8.26% | LOSS |
-| 2026-11-16 | Nifty 50 | +63.1 | Slightly ITM Call (25150 CE) | 25,291.10 | 25,277.30 | -0.05% | ₹-2,775.24 | -14.52% | LOSS |
