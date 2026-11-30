@@ -1,31 +1,31 @@
 {
   "stats": {
     "total_sessions_logged": 138,
-    "settled_sessions": 136,
-    "open_sessions": 2,
-    "active_trades_taken": 86,
+    "settled_sessions": 138,
+    "open_sessions": 0,
+    "active_trades_taken": 88,
     "wins": 26,
-    "losses": 60,
-    "win_rate_pct": 30.23,
-    "total_option_pnl_pts": -1517.35,
-    "total_option_pnl_inr": -61763.58,
-    "avg_roi_pct": -6.33,
+    "losses": 62,
+    "win_rate_pct": 29.55,
+    "total_option_pnl_pts": -1719.4,
+    "total_option_pnl_inr": -70970.05,
+    "avg_roi_pct": -7.38,
     "by_index": {
       "Nifty 50": {
-        "trades": 45,
+        "trades": 46,
         "wins": 13,
-        "win_rate_pct": 28.89,
-        "directional_gap_pts": 79.55,
-        "option_pnl_inr": -27072.85,
-        "avg_roi_pct": -9.12
+        "win_rate_pct": 28.26,
+        "directional_gap_pts": -79.2,
+        "option_pnl_inr": -32314.55,
+        "avg_roi_pct": -10.55
       },
       "Bank Nifty": {
-        "trades": 41,
+        "trades": 42,
         "wins": 13,
-        "win_rate_pct": 31.71,
-        "directional_gap_pts": 590.65,
-        "option_pnl_inr": -34690.73,
-        "avg_roi_pct": -3.25
+        "win_rate_pct": 30.95,
+        "directional_gap_pts": 103.7,
+        "option_pnl_inr": -38655.5,
+        "avg_roi_pct": -3.9
       }
     }
   },
@@ -5908,18 +5908,18 @@
       "lot_size": 30,
       "entry_premium_pts": 431.84,
       "stop_loss_level": 63152.3,
-      "status": "OPEN",
-      "exit_date": null,
-      "hold_calendar_days": null,
-      "exit_open_spot": null,
-      "india_vix_exit": null,
-      "actual_gap_pts": null,
-      "actual_gap_pct": null,
-      "exit_premium_pts": null,
-      "option_pnl_pts": null,
-      "option_roi_pct": null,
-      "option_pnl_inr": null,
-      "outcome": "OPEN"
+      "status": "SETTLED",
+      "exit_date": "2026-11-30",
+      "hold_calendar_days": 3,
+      "exit_open_spot": 63527.85,
+      "india_vix_exit": 16.55,
+      "actual_gap_pts": 486.95,
+      "actual_gap_pct": 0.7724,
+      "exit_premium_pts": 299.68,
+      "option_pnl_pts": -132.16,
+      "option_roi_pct": -30.6,
+      "option_pnl_inr": -3964.77,
+      "outcome": "LOSS"
     },
     {
       "trade_id": "2026-11-27_NIFTY",
@@ -5951,18 +5951,18 @@
       "lot_size": 75,
       "entry_premium_pts": 93.43,
       "stop_loss_level": 25628.6,
-      "status": "OPEN",
-      "exit_date": null,
-      "hold_calendar_days": null,
-      "exit_open_spot": null,
-      "india_vix_exit": null,
-      "actual_gap_pts": null,
-      "actual_gap_pct": null,
-      "exit_premium_pts": null,
-      "option_pnl_pts": null,
-      "option_roi_pct": null,
-      "option_pnl_inr": null,
-      "outcome": "OPEN"
+      "status": "SETTLED",
+      "exit_date": "2026-11-30",
+      "hold_calendar_days": 3,
+      "exit_open_spot": 25765.95,
+      "india_vix_exit": 16.55,
+      "actual_gap_pts": 158.75,
+      "actual_gap_pct": 0.6199,
+      "exit_premium_pts": 23.54,
+      "option_pnl_pts": -69.89,
+      "option_roi_pct": -74.8,
+      "option_pnl_inr": -5241.7,
+      "outcome": "LOSS"
     }
   ]
 }
