@@ -1,22 +1,22 @@
 # BTST / STBT Paper Trading Ledger & Testing Dataset
 
-- **Total Sessions Retained:** `140` (`138` settled, `2` open)
-- **Active Trades Taken (`|Score| >= 30`):** `88` (`26W / 62L`, **29.55%** win rate)
-- **Cumulative Option P&L:** **`₹-70,970.05`** (`-1719.40` option pts | `-7.38%` avg ROI/trade)
+- **Total Sessions Retained:** `140` (`140` settled, `0` open)
+- **Active Trades Taken (`|Score| >= 30`):** `90` (`26W / 64L`, **28.89%** win rate)
+- **Cumulative Option P&L:** **`₹-78,752.84`** (`-1909.63` option pts | `-7.87%` avg ROI/trade)
 
 ## Performance Breakdown by Index
 
 | Index | Lot Size | Trades Taken | Wins | Win Rate | Directional Gap Pts | Avg ROI / Trade | Option P&L (INR) |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Nifty 50 | 75 | 46 | 13 | 28.26% | -79.20 | -10.55% | ₹-32,314.55 |
-| Bank Nifty | 30 | 42 | 13 | 30.95% | +103.70 | -3.90% | ₹-38,655.50 |
+| Nifty 50 | 75 | 47 | 13 | 27.66% | -198.05 | -11.09% | ₹-35,774.19 |
+| Bank Nifty | 30 | 43 | 13 | 30.23% | -321.30 | -4.34% | ₹-42,978.65 |
 
 ## Complete Paper Trade Log (Newest First)
 
 | Entry Date | Index | Score | Signal | Structure | Entry Spot | Exit Open | Gap % | Entry Prem | Exit Prem | ROI % | P&L (INR) | Status |
 | :--- | :--- | ---: | :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | :--- |
-| 2026-11-30 (Mon) | Nifty 50 | +59.2 | STRONG BTST (Bullish) | Bull Call Debit Spread (26150/26500 CE) | 26,150.55 | - | - | 128.01 | - | - | - | OPEN |
-| 2026-11-30 (Mon) | Bank Nifty | +60.9 | STRONG BTST (Bullish) | Bull Call Debit Spread (64800/66500 CE) | 64,787.15 | - | - | 633.22 | - | - | - | OPEN |
+| 2026-11-30 (Mon) | Nifty 50 | +59.2 | STRONG BTST (Bullish) | Bull Call Debit Spread (26150/26500 CE) | 26,150.55 | 26,031.70 | -0.45% | 128.01 | 81.88 | -36.04% | ₹-3,459.64 | LOSS |
+| 2026-11-30 (Mon) | Bank Nifty | +60.9 | STRONG BTST (Bullish) | Bull Call Debit Spread (64800/66500 CE) | 64,787.15 | 64,362.15 | -0.66% | 633.22 | 489.12 | -22.76% | ₹-4,323.15 | LOSS |
 | 2026-11-27 (Fri) | Nifty 50 | -42.2 | MODERATE STBT (Bearish) | Bear Put Debit Spread (25600/25350 PE) | 25,607.20 | 25,765.95 | +0.62% | 93.43 | 23.54 | -74.80% | ₹-5,241.70 | LOSS |
 | 2026-11-27 (Fri) | Bank Nifty | -49.2 | MODERATE STBT (Bearish) | Bear Put Debit Spread (63000/61800 PE) | 63,040.90 | 63,527.85 | +0.77% | 431.84 | 299.68 | -30.60% | ₹-3,964.77 | LOSS |
 | 2026-11-26 (Thu) | Nifty 50 | +54.0 | MODERATE BTST (Bullish) | Bull Call Debit Spread (25900/26250 CE) | 25,884.50 | 25,839.25 | -0.17% | 125.86 | 99.14 | -21.23% | ₹-2,003.88 | LOSS |

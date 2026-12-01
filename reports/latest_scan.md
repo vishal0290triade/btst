@@ -1,36 +1,36 @@
 ## BTST / STBT Automated Scan Report
-- **Run Time (IST):** `2026-12-01 04:23:10`
-- **India VIX:** `16.55`
+- **Run Time (IST):** `2026-12-02 03:29:30`
+- **India VIX:** `16.16`
 
 | Metric | Nifty 50 (`^NSEI`) | Bank Nifty (`^NSEBANK`) |
 | :--- | :--- | :--- |
-| **Session Date** | `2026-11-30` | `2026-11-30` |
-| **Spot / 20-DMA** | `26,150.55` (ABOVE 20-DMA: `25,030.41`) | `64,787.15` (ABOVE 20-DMA: `60,616.33`) |
-| **Intraday Benchmark** | `25,896.22` (TWAP) | `63,991.42` (TWAP) |
-| **CLV / Day Body / Late Surge** | `100.0%` / `+1.49%` / `+0.85%` | `100.0%` / `+1.98%` / `+1.42%` |
-| **Heavyweight Sync** | `77.9%` | `84.2%` |
-| **BTST Score & Signal** | **`+59.2 / 100`** — STRONG BTST (Bullish) | **`+60.9 / 100`** — STRONG BTST (Bullish) |
-| **Paper Trade Structure** | Bull Call Debit Spread (26150/26500 CE) (`128.01` pts) | Bull Call Debit Spread (64800/66500 CE) (`633.22` pts) |
-| **Stop-Loss** | Break below 3:00-3:30 PM Low (25,933.80) | Break below 3:00-3:30 PM Low (64,037.70) |
-| **Morning Exit** | Book 50-100% at 9:15-9:20 AM gap open | Book 50-100% at 9:15-9:20 AM gap open |
+| **Session Date** | `2026-12-01` | `2026-12-01` |
+| **Spot / 20-DMA** | `25,893.25` (ABOVE 20-DMA: `25,172.42`) | `64,168.05` (ABOVE 20-DMA: `61,090.39`) |
+| **Intraday Benchmark** | `25,933.43` (TWAP) | `64,300.98` (TWAP) |
+| **CLV / Day Body / Late Surge** | `13.6%` / `-0.53%` / `-0.11%` | `23.1%` / `-0.30%` / `-0.19%` |
+| **Heavyweight Sync** | `43.6%` | `42.0%` |
+| **BTST Score & Signal** | **`-23.5 / 100`** — NO TRADE / NEUTRAL | **`-21.6 / 100`** — NO TRADE / NEUTRAL |
+| **Paper Trade Structure** | Stay in Cash (no directional edge) (`0.00` pts) | Stay in Cash (no directional edge) (`0.00` pts) |
+| **Stop-Loss** | - | - |
+| **Morning Exit** | - | - |
 
 ### Heavyweight Constituent CLV Breakdown
-- **Nifty 50:** `HDFCBANK: 100%`, `RELIANCE: 56%`, `ICICIBANK: 100%`, `INFY: 74%`, `TCS: 69%`, `AXISBANK: 16%`, `SBIN: 100%`, `KOTAKBANK: 52%`
-- **Bank Nifty:** `HDFCBANK: 100%`, `ICICIBANK: 100%`, `SBIN: 100%`, `AXISBANK: 16%`, `KOTAKBANK: 52%`
+- **Nifty 50:** `HDFCBANK: 50%`, `RELIANCE: 6%`, `ICICIBANK: 29%`, `INFY: 70%`, `TCS: 97%`, `AXISBANK: 70%`, `SBIN: 5%`, `KOTAKBANK: 63%`
+- **Bank Nifty:** `HDFCBANK: 50%`, `ICICIBANK: 29%`, `SBIN: 5%`, `AXISBANK: 70%`, `KOTAKBANK: 63%`
 
 ---
 
 ## Paper Trading Cumulative Summary
-- **Retained Dataset:** `140` sessions (`138` settled, `2` open) — see [paper_trades.csv](paper_trades.csv) & [paper_trades_summary.md](paper_trades_summary.md)
-- **Active Trades Taken:** `88` (`26W / 62L`, **29.55%** win rate)
-- **Cumulative Option P&L:** **`₹-70,970.05`** (`-7.38%` avg ROI/trade)
+- **Retained Dataset:** `140` sessions (`140` settled, `0` open) — see [paper_trades.csv](paper_trades.csv) & [paper_trades_summary.md](paper_trades_summary.md)
+- **Active Trades Taken:** `90` (`26W / 64L`, **28.89%** win rate)
+- **Cumulative Option P&L:** **`₹-78,752.84`** (`-7.87%` avg ROI/trade)
 
 ### Recent 15 Paper Trades
 
 | Date | Index | Score | Structure | Entry Spot | Exit Open | Gap % | Option P&L (INR) | ROI % | Status |
 | :--- | :--- | ---: | :--- | ---: | ---: | ---: | ---: | ---: | :--- |
-| 2026-11-30 | Nifty 50 | +59.2 | Bull Call Debit Spread (26150/26500 CE) | 26,150.55 | - | - | - | - | OPEN |
-| 2026-11-30 | Bank Nifty | +60.9 | Bull Call Debit Spread (64800/66500 CE) | 64,787.15 | - | - | - | - | OPEN |
+| 2026-11-30 | Nifty 50 | +59.2 | Bull Call Debit Spread (26150/26500 CE) | 26,150.55 | 26,031.70 | -0.45% | ₹-3,459.64 | -36.04% | LOSS |
+| 2026-11-30 | Bank Nifty | +60.9 | Bull Call Debit Spread (64800/66500 CE) | 64,787.15 | 64,362.15 | -0.66% | ₹-4,323.15 | -22.76% | LOSS |
 | 2026-11-27 | Nifty 50 | -42.2 | Bear Put Debit Spread (25600/25350 PE) | 25,607.20 | 25,765.95 | +0.62% | ₹-5,241.70 | -74.80% | LOSS |
 | 2026-11-27 | Bank Nifty | -49.2 | Bear Put Debit Spread (63000/61800 PE) | 63,040.90 | 63,527.85 | +0.77% | ₹-3,964.77 | -30.60% | LOSS |
 | 2026-11-26 | Nifty 50 | +54.0 | Bull Call Debit Spread (25900/26250 CE) | 25,884.50 | 25,839.25 | -0.17% | ₹-2,003.88 | -21.23% | LOSS |
