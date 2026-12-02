@@ -1,27 +1,27 @@
 {
-  "generated_at_ist": "2026-12-02T03:29:30.013123+05:30",
-  "india_vix": 16.16,
+  "generated_at_ist": "2026-12-02T12:44:33.678617+05:30",
+  "india_vix": 16.25,
   "indices": {
     "nifty_50": {
-      "trade_id": "2026-12-01_NIFTY",
+      "trade_id": "2026-12-02_NIFTY",
       "symbol": "^NSEI",
       "label": "Nifty 50",
-      "entry_date": "2026-12-01",
-      "weekday": "Tue",
+      "entry_date": "2026-12-02",
+      "weekday": "Wed",
       "is_friday": false,
-      "spot": 25893.25,
-      "sma20": 25172.42,
+      "spot": 25603.5,
+      "sma20": 25280.55,
       "trend": "ABOVE 20-DMA",
       "vwap_label": "TWAP",
-      "vwap": 25933.43,
-      "clv_pct": 13.6,
-      "r_intra_pct": -0.53,
-      "late_surge_pct": -0.11,
-      "hw_sync_pct": 43.6,
-      "india_vix_entry": 16.16,
+      "vwap": 25607.31,
+      "clv_pct": 24.4,
+      "r_intra_pct": -0.79,
+      "late_surge_pct": 0.0,
+      "hw_sync_pct": 32.5,
+      "india_vix_entry": 16.25,
       "exhaustion_flag": false,
       "exhaustion_warning": "No",
-      "score": -23.5,
+      "score": -17.3,
       "signal": "NO TRADE / NEUTRAL",
       "bias": "NEUTRAL",
       "trade_taken": false,
@@ -38,58 +38,58 @@
       "hw_details": [
         [
           "HDFCBANK",
-          50.0
+          16.9
         ],
         [
           "RELIANCE",
-          5.5
+          30.7
         ],
         [
           "ICICIBANK",
-          28.7
+          96.4
         ],
         [
           "INFY",
-          69.6
+          2.8
         ],
         [
           "TCS",
-          97.2
+          8.5
         ],
         [
           "AXISBANK",
-          69.5
+          21.5
         ],
         [
           "SBIN",
-          5.4
+          35.5
         ],
         [
           "KOTAKBANK",
-          63.4
+          29.0
         ]
       ]
     },
     "bank_nifty": {
-      "trade_id": "2026-12-01_BANKNIFTY",
+      "trade_id": "2026-12-02_BANKNIFTY",
       "symbol": "^NSEBANK",
       "label": "Bank Nifty",
-      "entry_date": "2026-12-01",
-      "weekday": "Tue",
+      "entry_date": "2026-12-02",
+      "weekday": "Wed",
       "is_friday": false,
-      "spot": 64168.05,
-      "sma20": 61090.39,
+      "spot": 63441.45,
+      "sma20": 61512.35,
       "trend": "ABOVE 20-DMA",
       "vwap_label": "TWAP",
-      "vwap": 64300.98,
-      "clv_pct": 23.1,
-      "r_intra_pct": -0.3,
-      "late_surge_pct": -0.19,
-      "hw_sync_pct": 42.0,
-      "india_vix_entry": 16.16,
+      "vwap": 63454.53,
+      "clv_pct": 26.2,
+      "r_intra_pct": -0.79,
+      "late_surge_pct": 0.0,
+      "hw_sync_pct": 44.0,
+      "india_vix_entry": 16.25,
       "exhaustion_flag": false,
       "exhaustion_warning": "No",
-      "score": -21.6,
+      "score": -11.7,
       "signal": "NO TRADE / NEUTRAL",
       "bias": "NEUTRAL",
       "trade_taken": false,
@@ -106,31 +106,31 @@
       "hw_details": [
         [
           "HDFCBANK",
-          50.0
+          16.9
         ],
         [
           "ICICIBANK",
-          28.7
+          96.4
         ],
         [
           "SBIN",
-          5.4
+          35.5
         ],
         [
           "AXISBANK",
-          69.5
+          21.5
         ],
         [
           "KOTAKBANK",
-          63.4
+          29.0
         ]
       ]
     }
   },
   "paper_trading_stats": {
-    "total_sessions_logged": 140,
+    "total_sessions_logged": 142,
     "settled_sessions": 140,
-    "open_sessions": 0,
+    "open_sessions": 2,
     "active_trades_taken": 90,
     "wins": 26,
     "losses": 64,
