@@ -1,22 +1,22 @@
 ## BTST / STBT Automated Scan Report
-- **Run Time (IST):** `2026-12-02 12:44:33`
-- **India VIX:** `16.25`
+- **Run Time (IST):** `2026-12-03 08:43:59`
+- **India VIX:** `16.10`
 
 | Metric | Nifty 50 (`^NSEI`) | Bank Nifty (`^NSEBANK`) |
 | :--- | :--- | :--- |
 | **Session Date** | `2026-12-02` | `2026-12-02` |
-| **Spot / 20-DMA** | `25,603.50` (ABOVE 20-DMA: `25,280.55`) | `63,441.45` (ABOVE 20-DMA: `61,512.35`) |
-| **Intraday Benchmark** | `25,607.31` (TWAP) | `63,454.53` (TWAP) |
-| **CLV / Day Body / Late Surge** | `24.4%` / `-0.79%` / `+0.00%` | `26.2%` / `-0.79%` / `+0.00%` |
-| **Heavyweight Sync** | `32.5%` | `44.0%` |
-| **BTST Score & Signal** | **`-17.3 / 100`** — NO TRADE / NEUTRAL | **`-11.7 / 100`** — NO TRADE / NEUTRAL |
-| **Paper Trade Structure** | Stay in Cash (no directional edge) (`0.00` pts) | Stay in Cash (no directional edge) (`0.00` pts) |
-| **Stop-Loss** | - | - |
-| **Morning Exit** | - | - |
+| **Spot / 20-DMA** | `25,670.00` (ABOVE 20-DMA: `25,283.88`) | `63,785.55` (ABOVE 20-DMA: `61,529.55`) |
+| **Intraday Benchmark** | `25,613.64` (TWAP) | `63,512.05` (TWAP) |
+| **CLV / Day Body / Late Surge** | `48.9%` / `-0.53%` / `+0.27%` | `70.8%` / `-0.25%` / `+0.39%` |
+| **Heavyweight Sync** | `62.0%` | `83.9%` |
+| **BTST Score & Signal** | **`+49.2 / 100`** — MODERATE BTST (Bullish) | **`+75.7 / 100`** — STRONG BTST (Bullish) |
+| **Paper Trade Structure** | Bull Call Debit Spread (25650/26000 CE) (`131.72` pts) | Bull Call Debit Spread (63800/65400 CE) (`600.68` pts) |
+| **Stop-Loss** | Break below 3:00-3:30 PM Low (25,571.15) | Break below 3:00-3:30 PM Low (63,522.10) |
+| **Morning Exit** | Book 50-100% at 9:15-9:20 AM gap open | Book 50-100% at 9:15-9:20 AM gap open |
 
 ### Heavyweight Constituent CLV Breakdown
-- **Nifty 50:** `HDFCBANK: 17%`, `RELIANCE: 31%`, `ICICIBANK: 96%`, `INFY: 3%`, `TCS: 8%`, `AXISBANK: 22%`, `SBIN: 36%`, `KOTAKBANK: 29%`
-- **Bank Nifty:** `HDFCBANK: 17%`, `ICICIBANK: 96%`, `SBIN: 36%`, `AXISBANK: 22%`, `KOTAKBANK: 29%`
+- **Nifty 50:** `HDFCBANK: 68%`, `RELIANCE: 32%`, `ICICIBANK: 100%`, `INFY: 43%`, `TCS: 12%`, `AXISBANK: 82%`, `SBIN: 82%`, `KOTAKBANK: 95%`
+- **Bank Nifty:** `HDFCBANK: 68%`, `ICICIBANK: 100%`, `SBIN: 82%`, `AXISBANK: 82%`, `KOTAKBANK: 95%`
 
 ---
 
