@@ -1,16 +1,16 @@
 ## BTST / STBT Automated Scan Report
-- **Run Time (IST):** `2026-12-04 23:50:07`
-- **India VIX:** `15.06`
+- **Run Time (IST):** `2026-12-05 01:19:43`
+- **India VIX:** `15.31`
 
 | Metric | Nifty 50 (`^NSEI`) | Bank Nifty (`^NSEBANK`) |
 | :--- | :--- | :--- |
 | **Session Date** | `2026-12-04` | `2026-12-04` |
 | **Spot / 20-DMA** | `25,698.90` (ABOVE 20-DMA: `25,462.67`) | `64,118.75` (ABOVE 20-DMA: `62,326.59`) |
-| **Intraday Benchmark** | `25,704.58` (TWAP) | `63,965.80` (TWAP) |
+| **Intraday Benchmark** | `25,704.60` (TWAP) | `63,965.72` (TWAP) |
 | **CLV / Day Body / Late Surge** | `70.0%` / `+0.08%` / `+0.07%` | `85.5%` / `+1.32%` / `+0.21%` |
 | **Heavyweight Sync** | `70.2%` | `72.4%` |
 | **BTST Score & Signal** | **`+27.7 / 100`** — NO TRADE / NEUTRAL | **`+47.4 / 100`** — MODERATE BTST (Bullish) |
-| **Paper Trade Structure** | Stay in Cash (no directional edge) (`0.00` pts) | Bull Call Debit Spread (64100/65700 CE) (`600.56` pts) |
+| **Paper Trade Structure** | Stay in Cash (no directional edge) (`0.00` pts) | Bull Call Debit Spread (64100/65700 CE) (`603.22` pts) |
 | **Stop-Loss** | - | Break below 3:00-3:30 PM Low (64,118.75) |
 | **Morning Exit** | - | Book 50-100% at 9:15-9:20 AM gap open |
 
