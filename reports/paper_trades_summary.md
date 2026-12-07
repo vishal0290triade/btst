@@ -1,22 +1,22 @@
 # BTST / STBT Paper Trading Ledger & Testing Dataset
 
-- **Total Sessions Retained:** `146` (`144` settled, `2` open)
-- **Active Trades Taken (`|Score| >= 30`):** `91` (`27W / 64L`, **29.67%** win rate)
-- **Cumulative Option P&L:** **`₹-78,682.95`** (`-1908.70` option pts | `-7.77%` avg ROI/trade)
+- **Total Sessions Retained:** `146` (`146` settled, `0` open)
+- **Active Trades Taken (`|Score| >= 30`):** `92` (`27W / 65L`, **29.35%** win rate)
+- **Cumulative Option P&L:** **`₹-79,171.35`** (`-1924.98` option pts | `-7.72%` avg ROI/trade)
 
 ## Performance Breakdown by Index
 
 | Index | Lot Size | Trades Taken | Wins | Win Rate | Directional Gap Pts | Avg ROI / Trade | Option P&L (INR) |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Nifty 50 | 75 | 48 | 14 | 29.17% | -168.90 | -10.85% | ₹-35,704.30 |
-| Bank Nifty | 30 | 43 | 13 | 30.23% | -321.30 | -4.34% | ₹-42,978.65 |
+| Bank Nifty | 30 | 44 | 13 | 29.55% | -245.55 | -4.31% | ₹-43,467.05 |
 
 ## Complete Paper Trade Log (Newest First)
 
 | Entry Date | Index | Score | Signal | Structure | Entry Spot | Exit Open | Gap % | Entry Prem | Exit Prem | ROI % | P&L (INR) | Status |
 | :--- | :--- | ---: | :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | :--- |
-| 2026-12-04 (Fri) | Nifty 50 | +27.7 | NO TRADE / NEUTRAL | Stay in Cash (no directional edge) | 25,698.90 | - | - | 0.00 | - | - | - | NO_TRADE_OPEN |
-| 2026-12-04 (Fri) | Bank Nifty | +47.4 | MODERATE BTST (Bullish) | Bull Call Debit Spread (64100/65700 CE) | 64,118.75 | - | - | 603.22 | - | - | - | OPEN |
+| 2026-12-04 (Fri) | Nifty 50 | +27.7 | NO TRADE / NEUTRAL | Stay in Cash (no directional edge) | 25,698.90 | 25,726.90 | +0.11% | 0.00 | 0.00 | +0.00% | ₹+0.00 | NO_TRADE |
+| 2026-12-04 (Fri) | Bank Nifty | +47.4 | MODERATE BTST (Bullish) | Bull Call Debit Spread (64100/65700 CE) | 64,118.75 | 64,194.50 | +0.12% | 603.22 | 586.94 | -2.70% | ₹-488.40 | LOSS |
 | 2026-12-03 (Thu) | Nifty 50 | +31.1 | MODERATE BTST (Bullish) | Bull Call Debit Spread (25650/25950 CE) | 25,648.50 | 25,677.65 | +0.11% | 111.86 | 112.79 | +0.83% | ₹+69.89 | WIN |
 | 2026-12-03 (Thu) | Bank Nifty | -8.0 | NO TRADE / NEUTRAL | Stay in Cash (no directional edge) | 63,275.70 | 63,284.50 | +0.01% | 0.00 | 0.00 | +0.00% | ₹+0.00 | NO_TRADE |
 | 2026-12-02 (Wed) | Nifty 50 | -17.3 | NO TRADE / NEUTRAL | Stay in Cash (no directional edge) | 25,603.50 | 25,779.85 | +0.69% | 0.00 | 0.00 | +0.00% | ₹+0.00 | NO_TRADE |
