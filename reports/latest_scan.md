@@ -1,36 +1,36 @@
 ## BTST / STBT Automated Scan Report
-- **Run Time (IST):** `2026-12-08 04:45:19`
-- **India VIX:** `15.06`
+- **Run Time (IST):** `2026-12-08 20:27:37`
+- **India VIX:** `14.43`
 
 | Metric | Nifty 50 (`^NSEI`) | Bank Nifty (`^NSEBANK`) |
 | :--- | :--- | :--- |
-| **Session Date** | `2026-12-07` | `2026-12-07` |
-| **Spot / 20-DMA** | `25,921.20` (ABOVE 20-DMA: `25,531.90`) | `64,265.60` (ABOVE 20-DMA: `62,651.19`) |
-| **Intraday Benchmark** | `25,762.57` (TWAP) | `63,938.10` (TWAP) |
-| **CLV / Day Body / Late Surge** | `100.0%` / `+0.70%` / `+0.69%` | `98.2%` / `+0.11%` / `+0.60%` |
-| **Heavyweight Sync** | `75.6%` | `69.4%` |
-| **BTST Score & Signal** | **`+90.3 / 100`** — STRONG BTST (Bullish) | **`+86.7 / 100`** — STRONG BTST (Bullish) |
-| **Paper Trade Structure** | Slightly ITM Call (25800 CE) (`241.82` pts) | Slightly ITM Call (63700 CE) (`1200.65` pts) |
-| **Stop-Loss** | Break below 3:00-3:30 PM Low (25,799.40) | Break below 3:00-3:30 PM Low (63,965.90) |
-| **Morning Exit** | Book 50-100% at 9:15-9:20 AM gap open | Book 50-100% at 9:15-9:20 AM gap open |
+| **Session Date** | `2026-12-08` | `2026-12-08` |
+| **Spot / 20-DMA** | `25,935.35` (ABOVE 20-DMA: `25,577.15`) | `64,155.65` (ABOVE 20-DMA: `62,904.67`) |
+| **Intraday Benchmark** | `26,014.32` (TWAP) | `64,324.95` (TWAP) |
+| **CLV / Day Body / Late Surge** | `22.2%` / `+0.20%` / `-0.20%` | `9.0%` / `-0.18%` / `-0.07%` |
+| **Heavyweight Sync** | `29.8%` | `20.0%` |
+| **BTST Score & Signal** | **`-27.3 / 100`** — NO TRADE / NEUTRAL | **`-34.1 / 100`** — MODERATE STBT (Bearish) |
+| **Paper Trade Structure** | Stay in Cash (no directional edge) (`0.00` pts) | Slightly ITM Put (65100 PE) (`1200.53` pts) |
+| **Stop-Loss** | - | Break above 3:00-3:30 PM High (64,224.00) |
+| **Morning Exit** | - | Book 50-100% at 9:15-9:20 AM gap-down open |
 
 ### Heavyweight Constituent CLV Breakdown
-- **Nifty 50:** `HDFCBANK: 86%`, `RELIANCE: 66%`, `ICICIBANK: 38%`, `INFY: 97%`, `TCS: 100%`, `AXISBANK: 100%`, `SBIN: 86%`, `KOTAKBANK: 46%`
-- **Bank Nifty:** `HDFCBANK: 86%`, `ICICIBANK: 38%`, `SBIN: 86%`, `AXISBANK: 100%`, `KOTAKBANK: 46%`
+- **Nifty 50:** `HDFCBANK: 31%`, `RELIANCE: 29%`, `ICICIBANK: 30%`, `INFY: 46%`, `TCS: 62%`, `AXISBANK: 0%`, `SBIN: 0%`, `KOTAKBANK: 7%`
+- **Bank Nifty:** `HDFCBANK: 31%`, `ICICIBANK: 30%`, `SBIN: 0%`, `AXISBANK: 0%`, `KOTAKBANK: 7%`
 
 ---
 
 ## Paper Trading Cumulative Summary
-- **Retained Dataset:** `148` sessions (`146` settled, `2` open) — see [paper_trades.csv](paper_trades.csv) & [paper_trades_summary.md](paper_trades_summary.md)
-- **Active Trades Taken:** `92` (`27W / 65L`, **29.35%** win rate)
-- **Cumulative Option P&L:** **`₹-79,171.35`** (`-7.72%` avg ROI/trade)
+- **Retained Dataset:** `148` sessions (`148` settled, `0` open) — see [paper_trades.csv](paper_trades.csv) & [paper_trades_summary.md](paper_trades_summary.md)
+- **Active Trades Taken:** `94` (`27W / 67L`, **28.72%** win rate)
+- **Cumulative Option P&L:** **`₹-85,295.54`** (`-7.85%` avg ROI/trade)
 
 ### Recent 15 Paper Trades
 
 | Date | Index | Score | Structure | Entry Spot | Exit Open | Gap % | Option P&L (INR) | ROI % | Status |
 | :--- | :--- | ---: | :--- | ---: | ---: | ---: | ---: | ---: | :--- |
-| 2026-12-07 | Nifty 50 | +90.3 | Slightly ITM Call (25800 CE) | 25,921.20 | - | - | - | - | OPEN |
-| 2026-12-07 | Bank Nifty | +86.7 | Slightly ITM Call (63700 CE) | 64,265.60 | - | - | - | - | OPEN |
+| 2026-12-07 | Nifty 50 | +90.3 | Slightly ITM Call (25800 CE) | 25,921.20 | 25,883.30 | -0.15% | ₹-4,117.12 | -22.70% | LOSS |
+| 2026-12-07 | Bank Nifty | +86.7 | Slightly ITM Call (63700 CE) | 64,265.60 | 64,271.85 | +0.01% | ₹-2,007.07 | -5.57% | LOSS |
 | 2026-12-04 | Nifty 50 | +27.7 | Stay in Cash (no directional edge) | 25,698.90 | 25,726.90 | +0.11% | ₹+0.00 | +0.00% | NO_TRADE |
 | 2026-12-04 | Bank Nifty | +47.4 | Bull Call Debit Spread (64100/65700 CE) | 64,118.75 | 64,194.50 | +0.12% | ₹-488.40 | -2.70% | LOSS |
 | 2026-12-03 | Nifty 50 | +31.1 | Bull Call Debit Spread (25650/25950 CE) | 25,648.50 | 25,677.65 | +0.11% | ₹+69.89 | +0.83% | WIN |
