@@ -1,5 +1,5 @@
 {
-  "generated_at_ist": "2026-12-09T22:56:14.139994+05:30",
+  "generated_at_ist": "2026-12-10T05:51:02.682769+05:30",
   "india_vix": 14.43,
   "indices": {
     "nifty_50": {
@@ -13,9 +13,9 @@
       "sma20": 25623.09,
       "trend": "ABOVE 20-DMA",
       "vwap_label": "TWAP",
-      "vwap": 25926.02,
+      "vwap": 25926.06,
       "clv_pct": 61.1,
-      "r_intra_pct": 0.15,
+      "r_intra_pct": 0.16,
       "late_surge_pct": 0.27,
       "hw_sync_pct": 58.5,
       "india_vix_entry": 14.43,
@@ -31,7 +31,7 @@
       "k_short": null,
       "dte_entry": 4,
       "lot_size": 75,
-      "entry_premium_pts": 230.74,
+      "entry_premium_pts": 230.71,
       "stop_loss": "Break below 3:00-3:30 PM Low (25,902.55)",
       "stop_loss_level": 25902.55,
       "exit_rule": "Book 50-100% at 9:15-9:20 AM gap open",
@@ -81,7 +81,7 @@
       "sma20": 63132.41,
       "trend": "ABOVE 20-DMA",
       "vwap_label": "TWAP",
-      "vwap": 64251.29,
+      "vwap": 64251.25,
       "clv_pct": 53.1,
       "r_intra_pct": 0.15,
       "late_surge_pct": 0.24,
@@ -99,7 +99,7 @@
       "k_short": null,
       "dte_entry": 15,
       "lot_size": 30,
-      "entry_premium_pts": 1126.43,
+      "entry_premium_pts": 1126.31,
       "stop_loss": "Break below 3:00-3:30 PM Low (64,140.30)",
       "stop_loss_level": 64140.3,
       "exit_rule": "Book 50-100% at 9:15-9:20 AM gap open",
@@ -128,9 +128,9 @@
     }
   },
   "paper_trading_stats": {
-    "total_sessions_logged": 150,
+    "total_sessions_logged": 152,
     "settled_sessions": 150,
-    "open_sessions": 0,
+    "open_sessions": 2,
     "active_trades_taken": 95,
     "wins": 27,
     "losses": 68,
