@@ -1,13 +1,13 @@
 ## BTST / STBT Automated Scan Report
-- **Run Time (IST):** `2026-12-12 08:19:16`
+- **Run Time (IST):** `2026-12-12 09:54:41`
 - **India VIX:** `14.85`
 
 | Metric | Nifty 50 (`^NSEI`) | Bank Nifty (`^NSEBANK`) |
 | :--- | :--- | :--- |
 | **Session Date** | `2026-12-11` | `2026-12-11` |
 | **Spot / 20-DMA** | `25,921.80` (ABOVE 20-DMA: `25,677.43`) | `64,552.90` (ABOVE 20-DMA: `63,437.99`) |
-| **Intraday Benchmark** | `25,791.12` (TWAP) | `63,997.51` (TWAP) |
-| **CLV / Day Body / Late Surge** | `92.0%` / `+1.30%` / `+0.04%` | `93.4%` / `+1.61%` / `+0.15%` |
+| **Intraday Benchmark** | `25,791.12` (TWAP) | `63,997.52` (TWAP) |
+| **CLV / Day Body / Late Surge** | `92.0%` / `+1.30%` / `+0.04%` | `93.4%` / `+1.62%` / `+0.16%` |
 | **Heavyweight Sync** | `69.0%` | `88.6%` |
 | **BTST Score & Signal** | **`+45.0 / 100`** — MODERATE BTST (Bullish) | **`+53.5 / 100`** — MODERATE BTST (Bullish) |
 | **Paper Trade Structure** | Bull Call Debit Spread (25900/26200 CE) (`117.68` pts) | Bull Call Debit Spread (64600/66100 CE) (`557.18` pts) |
