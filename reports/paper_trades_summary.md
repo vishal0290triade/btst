@@ -1,6 +1,6 @@
 # BTST / STBT Paper Trading Ledger & Testing Dataset
 
-- **Total Sessions Retained:** `154` (`154` settled, `0` open)
+- **Total Sessions Retained:** `156` (`154` settled, `2` open)
 - **Active Trades Taken (`|Score| >= 30`):** `99` (`29W / 70L`, **29.29%** win rate)
 - **Cumulative Option P&L:** **`₹-91,584.26`** (`-2193.14` option pts | `-7.49%` avg ROI/trade)
 
@@ -15,6 +15,8 @@
 
 | Entry Date | Index | Score | Signal | Structure | Entry Spot | Exit Open | Gap % | Entry Prem | Exit Prem | ROI % | P&L (INR) | Status |
 | :--- | :--- | ---: | :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | :--- |
+| 2026-12-11 (Fri) | Nifty 50 | +45.0 | MODERATE BTST (Bullish) | Bull Call Debit Spread (25900/26200 CE) | 25,921.80 | - | - | 117.68 | - | - | - | OPEN |
+| 2026-12-11 (Fri) | Bank Nifty | +53.5 | MODERATE BTST (Bullish) | Bull Call Debit Spread (64600/66100 CE) | 64,552.90 | - | - | 557.18 | - | - | - | OPEN |
 | 2026-12-10 (Thu) | Nifty 50 | -41.6 | MODERATE STBT (Bearish) | Bear Put Debit Spread (25700/25500 PE) | 25,719.45 | 25,590.35 | -0.50% | 73.19 | 99.43 | +35.86% | ₹+1,968.19 | WIN |
 | 2026-12-10 (Thu) | Bank Nifty | -46.7 | MODERATE STBT (Bearish) | Slightly ITM Put (64800 PE) | 63,869.55 | 63,531.55 | -0.53% | 1192.96 | 1379.81 | +15.66% | ₹+5,605.43 | WIN |
 | 2026-12-09 (Wed) | Nifty 50 | +55.3 | STRONG BTST (Bullish) | Slightly ITM Call (25850 CE) | 25,963.35 | 25,899.80 | -0.24% | 230.71 | 162.30 | -29.65% | ₹-5,130.80 | LOSS |
