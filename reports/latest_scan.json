@@ -1,159 +1,159 @@
 {
-  "generated_at_ist": "2026-12-12T09:54:41.217995+05:30",
+  "generated_at_ist": "2026-12-15T01:35:59.655268+05:30",
   "india_vix": 14.85,
   "indices": {
     "nifty_50": {
-      "trade_id": "2026-12-11_NIFTY",
+      "trade_id": "2026-12-14_NIFTY",
       "symbol": "^NSEI",
       "label": "Nifty 50",
-      "entry_date": "2026-12-11",
-      "weekday": "Fri",
-      "is_friday": true,
-      "spot": 25921.8,
-      "sma20": 25677.43,
+      "entry_date": "2026-12-14",
+      "weekday": "Mon",
+      "is_friday": false,
+      "spot": 25931.5,
+      "sma20": 25716.79,
       "trend": "ABOVE 20-DMA",
       "vwap_label": "TWAP",
-      "vwap": 25791.12,
-      "clv_pct": 92.0,
-      "r_intra_pct": 1.3,
-      "late_surge_pct": 0.04,
-      "hw_sync_pct": 69.0,
+      "vwap": 25879.28,
+      "clv_pct": 54.0,
+      "r_intra_pct": -0.22,
+      "late_surge_pct": 0.37,
+      "hw_sync_pct": 52.6,
       "india_vix_entry": 14.85,
-      "exhaustion_flag": true,
-      "exhaustion_warning": "YES (>1.25% move)",
-      "score": 45.0,
+      "exhaustion_flag": false,
+      "exhaustion_warning": "No",
+      "score": 52.3,
       "signal": "MODERATE BTST (Bullish)",
       "bias": "BULL",
       "trade_taken": true,
-      "structure": "Bull Call Debit Spread (25900/26200 CE)",
+      "structure": "Bull Call Debit Spread (25950/26250 CE)",
       "option_type": "CE_SPREAD",
-      "k_long": 25900.0,
-      "k_short": 26200.0,
+      "k_long": 25950.0,
+      "k_short": 26250.0,
       "dte_entry": 4,
       "lot_size": 75,
-      "entry_premium_pts": 117.68,
-      "stop_loss": "Break below 3:00-3:30 PM Low (25,901.20)",
-      "stop_loss_level": 25901.2,
+      "entry_premium_pts": 106.65,
+      "stop_loss": "Break below 3:00-3:30 PM Low (25,832.60)",
+      "stop_loss_level": 25832.6,
       "exit_rule": "Book 50-100% at 9:15-9:20 AM gap open",
       "hw_details": [
         [
           "HDFCBANK",
-          79.9
+          67.2
         ],
         [
           "RELIANCE",
-          71.2
+          38.5
         ],
         [
           "ICICIBANK",
-          87.4
+          76.2
         ],
         [
           "INFY",
-          11.4
+          37.2
         ],
         [
           "TCS",
-          20.0
+          27.5
         ],
         [
           "AXISBANK",
-          95.3
+          24.0
         ],
         [
           "SBIN",
-          100.0
+          52.7
         ],
         [
           "KOTAKBANK",
-          97.5
+          69.5
         ]
       ]
     },
     "bank_nifty": {
-      "trade_id": "2026-12-11_BANKNIFTY",
+      "trade_id": "2026-12-14_BANKNIFTY",
       "symbol": "^NSEBANK",
       "label": "Bank Nifty",
-      "entry_date": "2026-12-11",
-      "weekday": "Fri",
-      "is_friday": true,
-      "spot": 64552.9,
-      "sma20": 63437.99,
+      "entry_date": "2026-12-14",
+      "weekday": "Mon",
+      "is_friday": false,
+      "spot": 64391.65,
+      "sma20": 63605.86,
       "trend": "ABOVE 20-DMA",
       "vwap_label": "TWAP",
-      "vwap": 63997.52,
-      "clv_pct": 93.4,
-      "r_intra_pct": 1.62,
-      "late_surge_pct": 0.16,
-      "hw_sync_pct": 88.6,
+      "vwap": 64186.43,
+      "clv_pct": 63.9,
+      "r_intra_pct": -0.36,
+      "late_surge_pct": 0.43,
+      "hw_sync_pct": 63.0,
       "india_vix_entry": 14.85,
-      "exhaustion_flag": true,
-      "exhaustion_warning": "YES (>1.25% move)",
-      "score": 53.5,
-      "signal": "MODERATE BTST (Bullish)",
+      "exhaustion_flag": false,
+      "exhaustion_warning": "No",
+      "score": 63.5,
+      "signal": "STRONG BTST (Bullish)",
       "bias": "BULL",
       "trade_taken": true,
-      "structure": "Bull Call Debit Spread (64600/66100 CE)",
-      "option_type": "CE_SPREAD",
-      "k_long": 64600.0,
-      "k_short": 66100.0,
+      "structure": "Slightly ITM Call (63800 CE)",
+      "option_type": "CE",
+      "k_long": 63800.0,
+      "k_short": null,
       "dte_entry": 15,
       "lot_size": 30,
-      "entry_premium_pts": 557.18,
-      "stop_loss": "Break below 3:00-3:30 PM Low (64,417.55)",
-      "stop_loss_level": 64417.55,
+      "entry_premium_pts": 1208.95,
+      "stop_loss": "Break below 3:00-3:30 PM Low (64,116.85)",
+      "stop_loss_level": 64116.85,
       "exit_rule": "Book 50-100% at 9:15-9:20 AM gap open",
       "hw_details": [
         [
           "HDFCBANK",
-          79.9
+          67.2
         ],
         [
           "ICICIBANK",
-          87.4
+          76.2
         ],
         [
           "SBIN",
-          100.0
+          52.7
         ],
         [
           "AXISBANK",
-          95.3
+          24.0
         ],
         [
           "KOTAKBANK",
-          97.5
+          69.5
         ]
       ]
     }
   },
   "paper_trading_stats": {
     "total_sessions_logged": 156,
-    "settled_sessions": 154,
-    "open_sessions": 2,
-    "active_trades_taken": 99,
-    "wins": 29,
-    "losses": 70,
-    "win_rate_pct": 29.29,
-    "total_option_pnl_pts": -2193.14,
-    "total_option_pnl_inr": -91584.26,
-    "avg_roi_pct": -7.49,
+    "settled_sessions": 156,
+    "open_sessions": 0,
+    "active_trades_taken": 101,
+    "wins": 30,
+    "losses": 71,
+    "win_rate_pct": 29.7,
+    "total_option_pnl_pts": -2207.25,
+    "total_option_pnl_inr": -91982.05,
+    "avg_roi_pct": -7.36,
     "by_index": {
       "Nifty 50": {
-        "trades": 51,
-        "wins": 15,
-        "win_rate_pct": 29.41,
-        "directional_gap_pts": -141.25,
-        "option_pnl_inr": -42984.03,
-        "avg_roi_pct": -10.53
+        "trades": 52,
+        "wins": 16,
+        "win_rate_pct": 30.77,
+        "directional_gap_pts": -73.9,
+        "option_pnl_inr": -42941.56,
+        "avg_roi_pct": -10.32
       },
       "Bank Nifty": {
-        "trades": 48,
+        "trades": 49,
         "wins": 14,
-        "win_rate_pct": 29.17,
-        "directional_gap_pts": -135.85,
-        "option_pnl_inr": -48600.23,
-        "avg_roi_pct": -4.26
+        "win_rate_pct": 28.57,
+        "directional_gap_pts": -62.2,
+        "option_pnl_inr": -49040.49,
+        "avg_roi_pct": -4.23
       }
     }
   }
