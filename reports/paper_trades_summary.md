@@ -15,8 +15,8 @@
 
 | Entry Date | Index | Score | Signal | Structure | Entry Spot | Exit Open | Gap % | Entry Prem | Exit Prem | ROI % | P&L (INR) | Status |
 | :--- | :--- | ---: | :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | :--- |
-| 2026-12-16 (Wed) | Nifty 50 | -15.3 | NO TRADE / NEUTRAL | Stay in Cash (no directional edge) | 25,755.40 | - | - | 0.00 | - | - | - | NO_TRADE_OPEN |
-| 2026-12-16 (Wed) | Bank Nifty | -52.8 | MODERATE STBT (Bearish) | Slightly ITM Put (64400 PE) | 63,473.65 | - | - | 1195.61 | - | - | - | OPEN |
+| 2026-12-16 (Wed) | Nifty 50 | -69.3 | STRONG STBT (Bearish) | Slightly ITM Put (25850 PE) | 25,666.70 | - | - | 249.59 | - | - | - | OPEN |
+| 2026-12-16 (Wed) | Bank Nifty | -64.1 | STRONG STBT (Bearish) | Slightly ITM Put (64200 PE) | 63,250.95 | - | - | 1186.96 | - | - | - | OPEN |
 | 2026-12-15 (Tue) | Nifty 50 | +30.9 | MODERATE BTST (Bullish) | Bull Call Debit Spread (25950/26200 CE) | 25,925.15 | 25,791.15 | -0.52% | 92.29 | 50.41 | -45.38% | ₹-3,141.20 | LOSS |
 | 2026-12-15 (Tue) | Bank Nifty | -17.6 | NO TRADE / NEUTRAL | Stay in Cash (no directional edge) | 64,119.25 | 63,828.50 | -0.45% | 0.00 | 0.00 | +0.00% | ₹+0.00 | NO_TRADE |
 | 2026-12-11 (Fri) | Nifty 50 | +45.0 | MODERATE BTST (Bullish) | Bull Call Debit Spread (25900/26200 CE) | 25,921.80 | 25,989.15 | +0.26% | 117.68 | 118.25 | +0.48% | ₹+42.47 | WIN |

@@ -1,6 +1,6 @@
 ## BTST / STBT Automated Scan Report
-- **Run Time (IST):** `2026-12-16 20:26:35`
-- **India VIX:** `14.58`
+- **Run Time (IST):** `2026-12-17 01:07:38`
+- **India VIX:** `14.25`
 
 | Metric | Nifty 50 (`^NSEI`) | Bank Nifty (`^NSEBANK`) |
 | :--- | :--- | :--- |
@@ -10,7 +10,7 @@
 | **CLV / Day Body / Late Surge** | `12.0%` / `-0.48%` / `-0.10%` | `19.2%` / `-0.90%` / `-0.16%` |
 | **Heavyweight Sync** | `30.5%` | `38.1%` |
 | **BTST Score & Signal** | **`-69.3 / 100`** — STRONG STBT (Bearish) | **`-64.1 / 100`** — STRONG STBT (Bearish) |
-| **Paper Trade Structure** | Slightly ITM Put (25850 PE) (`252.81` pts) | Slightly ITM Put (64200 PE) (`1202.40` pts) |
+| **Paper Trade Structure** | Slightly ITM Put (25850 PE) (`249.59` pts) | Slightly ITM Put (64200 PE) (`1186.96` pts) |
 | **Stop-Loss** | Break above 3:00-3:30 PM High (25,691.80) | Break above 3:00-3:30 PM High (63,344.75) |
 | **Morning Exit** | Book 50-100% at 9:15-9:20 AM gap-down open | Book 50-100% at 9:15-9:20 AM gap-down open |
 
@@ -29,8 +29,8 @@
 
 | Date | Index | Score | Structure | Entry Spot | Exit Open | Gap % | Option P&L (INR) | ROI % | Status |
 | :--- | :--- | ---: | :--- | ---: | ---: | ---: | ---: | ---: | :--- |
-| 2026-12-16 | Nifty 50 | -15.3 | Stay in Cash (no directional edge) | 25,755.40 | - | - | - | - | NO_TRADE_OPEN |
-| 2026-12-16 | Bank Nifty | -52.8 | Slightly ITM Put (64400 PE) | 63,473.65 | - | - | - | - | OPEN |
+| 2026-12-16 | Nifty 50 | -69.3 | Slightly ITM Put (25850 PE) | 25,666.70 | - | - | - | - | OPEN |
+| 2026-12-16 | Bank Nifty | -64.1 | Slightly ITM Put (64200 PE) | 63,250.95 | - | - | - | - | OPEN |
 | 2026-12-15 | Nifty 50 | +30.9 | Bull Call Debit Spread (25950/26200 CE) | 25,925.15 | 25,791.15 | -0.52% | ₹-3,141.20 | -45.38% | LOSS |
 | 2026-12-15 | Bank Nifty | -17.6 | Stay in Cash (no directional edge) | 64,119.25 | 63,828.50 | -0.45% | ₹+0.00 | +0.00% | NO_TRADE |
 | 2026-12-11 | Nifty 50 | +45.0 | Bull Call Debit Spread (25900/26200 CE) | 25,921.80 | 25,989.15 | +0.26% | ₹+42.47 | +0.48% | WIN |
