@@ -1,12 +1,12 @@
 ## BTST / STBT Automated Scan Report
-- **Run Time (IST):** `2026-12-18 21:26:11`
+- **Run Time (IST):** `2026-12-18 22:22:40`
 - **India VIX:** `13.39`
 
 | Metric | Nifty 50 (`^NSEI`) | Bank Nifty (`^NSEBANK`) |
 | :--- | :--- | :--- |
 | **Session Date** | `2026-12-18` | `2026-12-18` |
 | **Spot / 20-DMA** | `25,728.55` (BELOW 20-DMA: `25,793.56`) | `63,909.60` (ABOVE 20-DMA: `63,899.43`) |
-| **Intraday Benchmark** | `25,723.27` (TWAP) | `63,736.77` (TWAP) |
+| **Intraday Benchmark** | `25,723.25` (TWAP) | `63,736.74` (TWAP) |
 | **CLV / Day Body / Late Surge** | `67.2%` / `+0.07%` / `-0.20%` | `84.3%` / `+0.33%` / `-0.06%` |
 | **Heavyweight Sync** | `44.1%` | `38.0%` |
 | **BTST Score & Signal** | **`-4.6 / 100`** — NO TRADE / NEUTRAL | **`+48.6 / 100`** — MODERATE BTST (Bullish) |
