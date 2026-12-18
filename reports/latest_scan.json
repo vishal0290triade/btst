@@ -1,136 +1,136 @@
 {
-  "generated_at_ist": "2026-12-17T21:31:43.177166+05:30",
-  "india_vix": 14.16,
+  "generated_at_ist": "2026-12-18T15:36:16.816545+05:30",
+  "india_vix": 13.41,
   "indices": {
     "nifty_50": {
-      "trade_id": "2026-12-17_NIFTY",
+      "trade_id": "2026-12-18_NIFTY",
       "symbol": "^NSEI",
       "label": "Nifty 50",
-      "entry_date": "2026-12-17",
-      "weekday": "Thu",
-      "is_friday": false,
-      "spot": 25660.25,
-      "sma20": 25782.84,
-      "trend": "BELOW 20-DMA",
+      "entry_date": "2026-12-18",
+      "weekday": "Fri",
+      "is_friday": true,
+      "spot": 25808.05,
+      "sma20": 25797.53,
+      "trend": "ABOVE 20-DMA",
       "vwap_label": "TWAP",
-      "vwap": 25599.87,
-      "clv_pct": 91.6,
-      "r_intra_pct": 0.25,
-      "late_surge_pct": -0.01,
-      "hw_sync_pct": 66.3,
-      "india_vix_entry": 14.16,
+      "vwap": 25726.31,
+      "clv_pct": 96.0,
+      "r_intra_pct": 0.38,
+      "late_surge_pct": 0.11,
+      "hw_sync_pct": 70.7,
+      "india_vix_entry": 13.41,
       "exhaustion_flag": false,
       "exhaustion_warning": "No",
-      "score": 26.0,
-      "signal": "NO TRADE / NEUTRAL",
-      "bias": "NEUTRAL",
-      "trade_taken": false,
-      "structure": "Stay in Cash (no directional edge)",
-      "option_type": "NONE",
-      "k_long": null,
-      "k_short": null,
+      "score": 75.0,
+      "signal": "STRONG BTST (Bullish)",
+      "bias": "BULL",
+      "trade_taken": true,
+      "structure": "Bull Call Debit Spread (25800/26050 CE)",
+      "option_type": "CE_SPREAD",
+      "k_long": 25800.0,
+      "k_short": 26050.0,
       "dte_entry": 4,
       "lot_size": 75,
-      "entry_premium_pts": 0.0,
-      "stop_loss": "-",
-      "stop_loss_level": null,
-      "exit_rule": "-",
+      "entry_premium_pts": 98.07,
+      "stop_loss": "Break below 3:00-3:30 PM Low (25,763.95)",
+      "stop_loss_level": 25763.95,
+      "exit_rule": "Book 50-100% at 9:15-9:20 AM gap open",
       "hw_details": [
         [
           "HDFCBANK",
-          97.4
+          91.5
         ],
         [
           "RELIANCE",
-          84.3
+          79.7
         ],
         [
           "ICICIBANK",
-          93.3
+          25.2
         ],
         [
           "INFY",
-          4.7
+          86.4
         ],
         [
           "TCS",
-          16.4
+          85.6
         ],
         [
           "AXISBANK",
-          28.3
+          8.9
         ],
         [
           "SBIN",
-          54.1
+          94.8
         ],
         [
           "KOTAKBANK",
-          53.2
+          68.7
         ]
       ]
     },
     "bank_nifty": {
-      "trade_id": "2026-12-17_BANKNIFTY",
+      "trade_id": "2026-12-18_BANKNIFTY",
       "symbol": "^NSEBANK",
       "label": "Bank Nifty",
-      "entry_date": "2026-12-17",
-      "weekday": "Thu",
-      "is_friday": false,
-      "spot": 63579.75,
-      "sma20": 63857.1,
-      "trend": "BELOW 20-DMA",
+      "entry_date": "2026-12-18",
+      "weekday": "Fri",
+      "is_friday": true,
+      "spot": 63981.4,
+      "sma20": 63903.02,
+      "trend": "ABOVE 20-DMA",
       "vwap_label": "TWAP",
-      "vwap": 63436.65,
-      "clv_pct": 85.4,
-      "r_intra_pct": 0.64,
-      "late_surge_pct": -0.17,
-      "hw_sync_pct": 77.1,
-      "india_vix_entry": 14.16,
+      "vwap": 63739.51,
+      "clv_pct": 93.2,
+      "r_intra_pct": 0.45,
+      "late_surge_pct": 0.05,
+      "hw_sync_pct": 60.4,
+      "india_vix_entry": 13.41,
       "exhaustion_flag": false,
       "exhaustion_warning": "No",
-      "score": 20.7,
-      "signal": "NO TRADE / NEUTRAL",
-      "bias": "NEUTRAL",
-      "trade_taken": false,
-      "structure": "Stay in Cash (no directional edge)",
-      "option_type": "NONE",
-      "k_long": null,
-      "k_short": null,
+      "score": 67.1,
+      "signal": "STRONG BTST (Bullish)",
+      "bias": "BULL",
+      "trade_taken": true,
+      "structure": "Bull Call Debit Spread (64000/65400 CE)",
+      "option_type": "CE_SPREAD",
+      "k_long": 64000.0,
+      "k_short": 65400.0,
       "dte_entry": 15,
       "lot_size": 30,
-      "entry_premium_pts": 0.0,
-      "stop_loss": "-",
-      "stop_loss_level": null,
-      "exit_rule": "-",
+      "entry_premium_pts": 524.48,
+      "stop_loss": "Break below 3:00-3:30 PM Low (63,918.55)",
+      "stop_loss_level": 63918.55,
+      "exit_rule": "Book 50-100% at 9:15-9:20 AM gap open",
       "hw_details": [
         [
           "HDFCBANK",
-          97.4
+          91.5
         ],
         [
           "ICICIBANK",
-          93.3
+          25.2
         ],
         [
           "SBIN",
-          54.1
+          94.8
         ],
         [
           "AXISBANK",
-          28.3
+          8.9
         ],
         [
           "KOTAKBANK",
-          53.2
+          68.7
         ]
       ]
     }
   },
   "paper_trading_stats": {
     "total_sessions_logged": 162,
-    "settled_sessions": 160,
-    "open_sessions": 2,
+    "settled_sessions": 162,
+    "open_sessions": 0,
     "active_trades_taken": 104,
     "wins": 32,
     "losses": 72,
