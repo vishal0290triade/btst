@@ -1,159 +1,159 @@
 {
-  "generated_at_ist": "2026-12-22T00:54:43.874676+05:30",
-  "india_vix": 13.39,
+  "generated_at_ist": "2026-12-22T16:23:03.704549+05:30",
+  "india_vix": 13.38,
   "indices": {
     "nifty_50": {
-      "trade_id": "2026-12-21_NIFTY",
+      "trade_id": "2026-12-22_NIFTY",
       "symbol": "^NSEI",
       "label": "Nifty 50",
-      "entry_date": "2026-12-21",
-      "weekday": "Mon",
+      "entry_date": "2026-12-22",
+      "weekday": "Tue",
       "is_friday": false,
-      "spot": 25562.55,
-      "sma20": 25781.65,
+      "spot": 25465.2,
+      "sma20": 25787.43,
       "trend": "BELOW 20-DMA",
       "vwap_label": "TWAP",
-      "vwap": 25580.54,
-      "clv_pct": 13.1,
-      "r_intra_pct": -0.65,
-      "late_surge_pct": 0.07,
-      "hw_sync_pct": 23.3,
-      "india_vix_entry": 13.39,
+      "vwap": 25389.83,
+      "clv_pct": 60.2,
+      "r_intra_pct": -0.41,
+      "late_surge_pct": 0.33,
+      "hw_sync_pct": 60.0,
+      "india_vix_entry": 13.38,
       "exhaustion_flag": false,
       "exhaustion_warning": "No",
-      "score": -65.1,
-      "signal": "STRONG STBT (Bearish)",
-      "bias": "BEAR",
-      "trade_taken": true,
-      "structure": "Slightly ITM Put (25700 PE)",
-      "option_type": "PE",
-      "k_long": 25700.0,
+      "score": 17.5,
+      "signal": "NO TRADE / NEUTRAL",
+      "bias": "NEUTRAL",
+      "trade_taken": false,
+      "structure": "Stay in Cash (no directional edge)",
+      "option_type": "NONE",
+      "k_long": null,
       "k_short": null,
       "dte_entry": 4,
       "lot_size": 75,
-      "entry_premium_pts": 210.67,
-      "stop_loss": "Break above 3:00-3:30 PM High (25,578.10)",
-      "stop_loss_level": 25578.1,
-      "exit_rule": "Book 50-100% at 9:15-9:20 AM gap-down open",
+      "entry_premium_pts": 0.0,
+      "stop_loss": "-",
+      "stop_loss_level": null,
+      "exit_rule": "-",
       "hw_details": [
         [
           "HDFCBANK",
-          0.0
+          44.0
         ],
         [
           "RELIANCE",
-          35.8
+          92.4
         ],
         [
           "ICICIBANK",
-          7.4
+          34.2
         ],
         [
           "INFY",
-          51.1
+          55.9
         ],
         [
           "TCS",
-          42.0
+          68.5
         ],
         [
           "AXISBANK",
-          14.9
+          79.5
         ],
         [
           "SBIN",
-          18.1
+          100.0
         ],
         [
           "KOTAKBANK",
-          60.1
+          27.4
         ]
       ]
     },
     "bank_nifty": {
-      "trade_id": "2026-12-21_BANKNIFTY",
+      "trade_id": "2026-12-22_BANKNIFTY",
       "symbol": "^NSEBANK",
       "label": "Bank Nifty",
-      "entry_date": "2026-12-21",
-      "weekday": "Mon",
+      "entry_date": "2026-12-22",
+      "weekday": "Tue",
       "is_friday": false,
-      "spot": 62906.95,
-      "sma20": 63813.01,
+      "spot": 62739.0,
+      "sma20": 63820.7,
       "trend": "BELOW 20-DMA",
       "vwap_label": "TWAP",
-      "vwap": 63133.36,
-      "clv_pct": 2.7,
-      "r_intra_pct": -1.39,
-      "late_surge_pct": -0.03,
-      "hw_sync_pct": 13.4,
-      "india_vix_entry": 13.39,
-      "exhaustion_flag": true,
-      "exhaustion_warning": "YES (>1.25% move)",
-      "score": -51.5,
-      "signal": "MODERATE STBT (Bearish)",
-      "bias": "BEAR",
-      "trade_taken": true,
-      "structure": "Slightly ITM Put (63800 PE)",
-      "option_type": "PE",
-      "k_long": 63800.0,
+      "vwap": 62390.36,
+      "clv_pct": 74.6,
+      "r_intra_pct": -0.25,
+      "late_surge_pct": 0.29,
+      "hw_sync_pct": 50.8,
+      "india_vix_entry": 13.38,
+      "exhaustion_flag": false,
+      "exhaustion_warning": "No",
+      "score": 21.1,
+      "signal": "NO TRADE / NEUTRAL",
+      "bias": "NEUTRAL",
+      "trade_taken": false,
+      "structure": "Stay in Cash (no directional edge)",
+      "option_type": "NONE",
+      "k_long": null,
       "k_short": null,
       "dte_entry": 15,
       "lot_size": 30,
-      "entry_premium_pts": 1106.35,
-      "stop_loss": "Break above 3:00-3:30 PM High (62,998.55)",
-      "stop_loss_level": 62998.55,
-      "exit_rule": "Book 50-100% at 9:15-9:20 AM gap-down open",
+      "entry_premium_pts": 0.0,
+      "stop_loss": "-",
+      "stop_loss_level": null,
+      "exit_rule": "-",
       "hw_details": [
         [
           "HDFCBANK",
-          0.0
+          44.0
         ],
         [
           "ICICIBANK",
-          7.4
+          34.2
         ],
         [
           "SBIN",
-          18.1
+          100.0
         ],
         [
           "AXISBANK",
-          14.9
+          79.5
         ],
         [
           "KOTAKBANK",
-          60.1
+          27.4
         ]
       ]
     }
   },
   "paper_trading_stats": {
     "total_sessions_logged": 166,
-    "settled_sessions": 164,
-    "open_sessions": 2,
-    "active_trades_taken": 105,
+    "settled_sessions": 166,
+    "open_sessions": 0,
+    "active_trades_taken": 107,
     "wins": 32,
-    "losses": 73,
-    "win_rate_pct": 30.48,
-    "total_option_pnl_pts": -2273.54,
-    "total_option_pnl_inr": -94366.24,
+    "losses": 75,
+    "win_rate_pct": 29.91,
+    "total_option_pnl_pts": -2329.5,
+    "total_option_pnl_inr": -97168.16,
     "avg_roi_pct": -7.51,
     "by_index": {
       "Nifty 50": {
-        "trades": 54,
+        "trades": 55,
         "wins": 17,
-        "win_rate_pct": 31.48,
-        "directional_gap_pts": -137.4,
-        "option_pnl_inr": -43600.63,
-        "avg_roi_pct": -10.53
+        "win_rate_pct": 30.91,
+        "directional_gap_pts": -145.75,
+        "option_pnl_inr": -45472.64,
+        "avg_roi_pct": -10.56
       },
       "Bank Nifty": {
-        "trades": 51,
+        "trades": 52,
         "wins": 15,
-        "win_rate_pct": 29.41,
-        "directional_gap_pts": -100.15,
-        "option_pnl_inr": -50765.61,
-        "avg_roi_pct": -4.31
+        "win_rate_pct": 28.85,
+        "directional_gap_pts": -91.25,
+        "option_pnl_inr": -51695.52,
+        "avg_roi_pct": -4.28
       }
     }
   }
