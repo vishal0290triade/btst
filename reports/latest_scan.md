@@ -1,27 +1,27 @@
 ## BTST / STBT Automated Scan Report
-- **Run Time (IST):** `2026-12-22 22:42:23`
-- **India VIX:** `13.38`
+- **Run Time (IST):** `2026-12-23 16:29:32`
+- **India VIX:** `13.07`
 
 | Metric | Nifty 50 (`^NSEI`) | Bank Nifty (`^NSEBANK`) |
 | :--- | :--- | :--- |
-| **Session Date** | `2026-12-22` | `2026-12-22` |
-| **Spot / 20-DMA** | `25,465.20` (BELOW 20-DMA: `25,787.43`) | `62,739.00` (BELOW 20-DMA: `63,820.70`) |
-| **Intraday Benchmark** | `25,389.83` (TWAP) | `62,390.36` (TWAP) |
-| **CLV / Day Body / Late Surge** | `60.2%` / `-0.41%` / `+0.33%` | `74.6%` / `-0.25%` / `+0.29%` |
-| **Heavyweight Sync** | `60.0%` | `50.8%` |
-| **BTST Score & Signal** | **`+17.5 / 100`** — NO TRADE / NEUTRAL | **`+21.1 / 100`** — NO TRADE / NEUTRAL |
-| **Paper Trade Structure** | Stay in Cash (no directional edge) (`0.00` pts) | Stay in Cash (no directional edge) (`0.00` pts) |
-| **Stop-Loss** | - | - |
-| **Morning Exit** | - | - |
+| **Session Date** | `2026-12-23` | `2026-12-23` |
+| **Spot / 20-DMA** | `25,526.00` (BELOW 20-DMA: `25,790.47`) | `62,990.50` (BELOW 20-DMA: `63,833.27`) |
+| **Intraday Benchmark** | `25,416.94` (TWAP) | `62,660.99` (TWAP) |
+| **CLV / Day Body / Late Surge** | `100.0%` / `+0.47%` / `+0.07%` | `95.2%` / `+0.62%` / `-0.03%` |
+| **Heavyweight Sync** | `70.3%` | `77.4%` |
+| **BTST Score & Signal** | **`+35.6 / 100`** — MODERATE BTST (Bullish) | **`+31.9 / 100`** — MODERATE BTST (Bullish) |
+| **Paper Trade Structure** | Bull Call Debit Spread (25550/25800 CE) (`88.68` pts) | Slightly ITM Call (62500 CE) (`1042.29` pts) |
+| **Stop-Loss** | Break below 3:00-3:30 PM Low (25,425.55) | Break below 3:00-3:30 PM Low (62,773.70) |
+| **Morning Exit** | Book 50-100% at 9:15-9:20 AM gap open | Book 50-100% at 9:15-9:20 AM gap open |
 
 ### Heavyweight Constituent CLV Breakdown
-- **Nifty 50:** `HDFCBANK: 44%`, `RELIANCE: 92%`, `ICICIBANK: 34%`, `INFY: 56%`, `TCS: 68%`, `AXISBANK: 80%`, `SBIN: 100%`, `KOTAKBANK: 27%`
-- **Bank Nifty:** `HDFCBANK: 44%`, `ICICIBANK: 34%`, `SBIN: 100%`, `AXISBANK: 80%`, `KOTAKBANK: 27%`
+- **Nifty 50:** `HDFCBANK: 94%`, `RELIANCE: 96%`, `ICICIBANK: 72%`, `INFY: 25%`, `TCS: 14%`, `AXISBANK: 59%`, `SBIN: 100%`, `KOTAKBANK: 36%`
+- **Bank Nifty:** `HDFCBANK: 94%`, `ICICIBANK: 72%`, `SBIN: 100%`, `AXISBANK: 59%`, `KOTAKBANK: 36%`
 
 ---
 
 ## Paper Trading Cumulative Summary
-- **Retained Dataset:** `168` sessions (`166` settled, `2` open) — see [paper_trades.csv](paper_trades.csv) & [paper_trades_summary.md](paper_trades_summary.md)
+- **Retained Dataset:** `168` sessions (`168` settled, `0` open) — see [paper_trades.csv](paper_trades.csv) & [paper_trades_summary.md](paper_trades_summary.md)
 - **Active Trades Taken:** `107` (`32W / 75L`, **29.91%** win rate)
 - **Cumulative Option P&L:** **`₹-97,168.16`** (`-7.51%` avg ROI/trade)
 
@@ -29,8 +29,8 @@
 
 | Date | Index | Score | Structure | Entry Spot | Exit Open | Gap % | Option P&L (INR) | ROI % | Status |
 | :--- | :--- | ---: | :--- | ---: | ---: | ---: | ---: | ---: | :--- |
-| 2026-12-22 | Nifty 50 | +17.5 | Stay in Cash (no directional edge) | 25,465.20 | - | - | - | - | NO_TRADE_OPEN |
-| 2026-12-22 | Bank Nifty | +21.1 | Stay in Cash (no directional edge) | 62,739.00 | - | - | - | - | NO_TRADE_OPEN |
+| 2026-12-22 | Nifty 50 | +17.5 | Stay in Cash (no directional edge) | 25,465.20 | 25,406.20 | -0.23% | ₹+0.00 | +0.00% | NO_TRADE |
+| 2026-12-22 | Bank Nifty | +21.1 | Stay in Cash (no directional edge) | 62,739.00 | 62,603.55 | -0.22% | ₹+0.00 | +0.00% | NO_TRADE |
 | 2026-12-21 | Nifty 50 | -65.1 | Slightly ITM Put (25700 PE) | 25,562.55 | 25,570.90 | +0.03% | ₹-1,872.01 | -11.85% | LOSS |
 | 2026-12-21 | Bank Nifty | -51.5 | Slightly ITM Put (63800 PE) | 62,906.95 | 62,898.05 | -0.01% | ₹-929.91 | -2.80% | LOSS |
 | 2026-12-18 | Nifty 50 | -4.6 | Stay in Cash (no directional edge) | 25,728.55 | 25,730.15 | +0.01% | ₹+0.00 | +0.00% | NO_TRADE |
