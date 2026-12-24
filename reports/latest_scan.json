@@ -1,5 +1,5 @@
 {
-  "generated_at_ist": "2026-12-24T16:28:45.304367+05:30",
+  "generated_at_ist": "2026-12-24T22:20:28.336460+05:30",
   "india_vix": 12.65,
   "indices": {
     "nifty_50": {
@@ -128,9 +128,9 @@
     }
   },
   "paper_trading_stats": {
-    "total_sessions_logged": 170,
+    "total_sessions_logged": 172,
     "settled_sessions": 170,
-    "open_sessions": 0,
+    "open_sessions": 2,
     "active_trades_taken": 109,
     "wins": 32,
     "losses": 77,
