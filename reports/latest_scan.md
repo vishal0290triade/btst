@@ -1,5 +1,5 @@
 ## BTST / STBT Automated Scan Report
-- **Run Time (IST):** `2026-12-25 16:40:13`
+- **Run Time (IST):** `2026-12-25 22:19:59`
 - **India VIX:** `12.66`
 
 | Metric | Nifty 50 (`^NSEI`) | Bank Nifty (`^NSEBANK`) |
@@ -29,7 +29,7 @@
 
 | Date | Index | Score | Structure | Entry Spot | Exit Open | Gap % | Option P&L (INR) | ROI % | Status |
 | :--- | :--- | ---: | :--- | ---: | ---: | ---: | ---: | ---: | :--- |
-| 2026-12-24 | Nifty 50 | -61.5 | Slightly ITM Put (25450 PE) | 25,280.40 | - | - | - | - | OPEN |
+| 2026-12-24 | Nifty 50 | -60.9 | Slightly ITM Put (25450 PE) | 25,280.40 | - | - | - | - | OPEN |
 | 2026-12-24 | Bank Nifty | -36.6 | Slightly ITM Put (63800 PE) | 62,977.10 | - | - | - | - | OPEN |
 | 2026-12-23 | Nifty 50 | +35.6 | Bull Call Debit Spread (25550/25800 CE) | 25,526.00 | 25,490.45 | -0.14% | ₹-1,415.11 | -21.28% | LOSS |
 | 2026-12-23 | Bank Nifty | +31.9 | Slightly ITM Call (62500 CE) | 62,990.50 | 62,902.10 | -0.14% | ₹-3,597.70 | -11.51% | LOSS |
