@@ -1,15 +1,15 @@
 ## BTST / STBT Automated Scan Report
-- **Run Time (IST):** `2026-12-25 22:19:59`
+- **Run Time (IST):** `2026-12-25 23:23:22`
 - **India VIX:** `12.66`
 
 | Metric | Nifty 50 (`^NSEI`) | Bank Nifty (`^NSEBANK`) |
 | :--- | :--- | :--- |
 | **Session Date** | `2026-12-24` | `2026-12-24` |
 | **Spot / 20-DMA** | `25,280.40` (BELOW 20-DMA: `25,742.56`) | `62,977.10` (BELOW 20-DMA: `63,757.15`) |
-| **Intraday Benchmark** | `25,321.19` (TWAP) | `62,984.08` (TWAP) |
-| **CLV / Day Body / Late Surge** | `11.1%` / `-0.82%` / `+0.04%` | `54.5%` / `+0.12%` / `-0.03%` |
+| **Intraday Benchmark** | `25,321.20` (TWAP) | `62,984.09` (TWAP) |
+| **CLV / Day Body / Late Surge** | `11.1%` / `-0.82%` / `+0.02%` | `54.5%` / `+0.12%` / `-0.03%` |
 | **Heavyweight Sync** | `40.0%` | `42.6%` |
-| **BTST Score & Signal** | **`-60.9 / 100`** — STRONG STBT (Bearish) | **`-36.6 / 100`** — MODERATE STBT (Bearish) |
+| **BTST Score & Signal** | **`-61.5 / 100`** — STRONG STBT (Bearish) | **`-36.6 / 100`** — MODERATE STBT (Bearish) |
 | **Paper Trade Structure** | Slightly ITM Put (25450 PE) (`223.19` pts) | Slightly ITM Put (63800 PE) (`1026.08` pts) |
 | **Stop-Loss** | Break above 3:00-3:30 PM High (25,280.40) | Break above 3:00-3:30 PM High (62,989.55) |
 | **Morning Exit** | Book 50-100% at 9:15-9:20 AM gap-down open | Book 50-100% at 9:15-9:20 AM gap-down open |
@@ -29,7 +29,7 @@
 
 | Date | Index | Score | Structure | Entry Spot | Exit Open | Gap % | Option P&L (INR) | ROI % | Status |
 | :--- | :--- | ---: | :--- | ---: | ---: | ---: | ---: | ---: | :--- |
-| 2026-12-24 | Nifty 50 | -60.9 | Slightly ITM Put (25450 PE) | 25,280.40 | - | - | - | - | OPEN |
+| 2026-12-24 | Nifty 50 | -61.5 | Slightly ITM Put (25450 PE) | 25,280.40 | - | - | - | - | OPEN |
 | 2026-12-24 | Bank Nifty | -36.6 | Slightly ITM Put (63800 PE) | 62,977.10 | - | - | - | - | OPEN |
 | 2026-12-23 | Nifty 50 | +35.6 | Bull Call Debit Spread (25550/25800 CE) | 25,526.00 | 25,490.45 | -0.14% | ₹-1,415.11 | -21.28% | LOSS |
 | 2026-12-23 | Bank Nifty | +31.9 | Slightly ITM Call (62500 CE) | 62,990.50 | 62,902.10 | -0.14% | ₹-3,597.70 | -11.51% | LOSS |
