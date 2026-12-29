@@ -1,159 +1,159 @@
 {
-  "generated_at_ist": "2026-12-29T01:48:14.911246+05:30",
-  "india_vix": 12.66,
+  "generated_at_ist": "2026-12-29T17:15:44.318077+05:30",
+  "india_vix": 13.1,
   "indices": {
     "nifty_50": {
-      "trade_id": "2026-12-28_NIFTY",
+      "trade_id": "2026-12-29_NIFTY",
       "symbol": "^NSEI",
       "label": "Nifty 50",
-      "entry_date": "2026-12-28",
-      "weekday": "Mon",
+      "entry_date": "2026-12-29",
+      "weekday": "Tue",
       "is_friday": false,
-      "spot": 25390.65,
-      "sma20": 25731.74,
+      "spot": 25274.85,
+      "sma20": 25687.95,
       "trend": "BELOW 20-DMA",
       "vwap_label": "TWAP",
-      "vwap": 25304.02,
-      "clv_pct": 100.0,
-      "r_intra_pct": 0.44,
-      "late_surge_pct": 0.31,
-      "hw_sync_pct": 72.9,
-      "india_vix_entry": 12.66,
+      "vwap": 25258.47,
+      "clv_pct": 46.3,
+      "r_intra_pct": -0.29,
+      "late_surge_pct": 0.39,
+      "hw_sync_pct": 40.8,
+      "india_vix_entry": 13.1,
       "exhaustion_flag": false,
       "exhaustion_warning": "No",
-      "score": 45.7,
-      "signal": "MODERATE BTST (Bullish)",
-      "bias": "BULL",
-      "trade_taken": true,
-      "structure": "Bull Call Debit Spread (25400/25650 CE)",
-      "option_type": "CE_SPREAD",
-      "k_long": 25400.0,
-      "k_short": 25650.0,
+      "score": 3.9,
+      "signal": "NO TRADE / NEUTRAL",
+      "bias": "NEUTRAL",
+      "trade_taken": false,
+      "structure": "Stay in Cash (no directional edge)",
+      "option_type": "NONE",
+      "k_long": null,
+      "k_short": null,
       "dte_entry": 4,
       "lot_size": 75,
-      "entry_premium_pts": 91.39,
-      "stop_loss": "Break below 3:00-3:30 PM Low (25,331.15)",
-      "stop_loss_level": 25331.15,
-      "exit_rule": "Book 50-100% at 9:15-9:20 AM gap open",
+      "entry_premium_pts": 0.0,
+      "stop_loss": "-",
+      "stop_loss_level": null,
+      "exit_rule": "-",
       "hw_details": [
         [
           "HDFCBANK",
-          60.4
+          31.6
         ],
         [
           "RELIANCE",
-          53.2
+          45.5
         ],
         [
           "ICICIBANK",
-          78.8
+          22.7
         ],
         [
           "INFY",
-          73.4
+          74.0
         ],
         [
           "TCS",
-          100.0
+          49.1
         ],
         [
           "AXISBANK",
-          87.0
+          31.9
         ],
         [
           "SBIN",
-          100.0
+          32.0
         ],
         [
           "KOTAKBANK",
-          91.2
+          53.4
         ]
       ]
     },
     "bank_nifty": {
-      "trade_id": "2026-12-28_BANKNIFTY",
+      "trade_id": "2026-12-29_BANKNIFTY",
       "symbol": "^NSEBANK",
       "label": "Bank Nifty",
-      "entry_date": "2026-12-28",
-      "weekday": "Mon",
+      "entry_date": "2026-12-29",
+      "weekday": "Tue",
       "is_friday": false,
-      "spot": 63391.75,
-      "sma20": 63774.69,
+      "spot": 62849.75,
+      "sma20": 63677.82,
       "trend": "BELOW 20-DMA",
       "vwap_label": "TWAP",
-      "vwap": 63063.83,
-      "clv_pct": 98.7,
-      "r_intra_pct": 0.82,
-      "late_surge_pct": 0.31,
-      "hw_sync_pct": 77.7,
-      "india_vix_entry": 12.66,
+      "vwap": 62939.92,
+      "clv_pct": 31.4,
+      "r_intra_pct": -0.95,
+      "late_surge_pct": 0.22,
+      "hw_sync_pct": 31.7,
+      "india_vix_entry": 13.1,
       "exhaustion_flag": false,
       "exhaustion_warning": "No",
-      "score": 46.8,
-      "signal": "MODERATE BTST (Bullish)",
-      "bias": "BULL",
+      "score": -45.2,
+      "signal": "MODERATE STBT (Bearish)",
+      "bias": "BEAR",
       "trade_taken": true,
-      "structure": "Slightly ITM Call (63000 CE)",
-      "option_type": "CE",
-      "k_long": 63000.0,
+      "structure": "Slightly ITM Put (63700 PE)",
+      "option_type": "PE",
+      "k_long": 63700.0,
       "k_short": null,
       "dte_entry": 15,
       "lot_size": 30,
-      "entry_premium_pts": 964.28,
-      "stop_loss": "Break below 3:00-3:30 PM Low (63,306.30)",
-      "stop_loss_level": 63306.3,
-      "exit_rule": "Book 50-100% at 9:15-9:20 AM gap open",
+      "entry_premium_pts": 1063.76,
+      "stop_loss": "Break above 3:00-3:30 PM High (62,849.75)",
+      "stop_loss_level": 62849.75,
+      "exit_rule": "Book 50-100% at 9:15-9:20 AM gap-down open",
       "hw_details": [
         [
           "HDFCBANK",
-          60.4
+          31.6
         ],
         [
           "ICICIBANK",
-          78.8
+          22.7
         ],
         [
           "SBIN",
-          100.0
+          32.0
         ],
         [
           "AXISBANK",
-          87.0
+          31.9
         ],
         [
           "KOTAKBANK",
-          91.2
+          53.4
         ]
       ]
     }
   },
   "paper_trading_stats": {
     "total_sessions_logged": 174,
-    "settled_sessions": 172,
-    "open_sessions": 2,
-    "active_trades_taken": 111,
+    "settled_sessions": 174,
+    "open_sessions": 0,
+    "active_trades_taken": 113,
     "wins": 32,
-    "losses": 79,
-    "win_rate_pct": 28.83,
-    "total_option_pnl_pts": -2534.56,
-    "total_option_pnl_inr": -106595.06,
-    "avg_roi_pct": -7.76,
+    "losses": 81,
+    "win_rate_pct": 28.32,
+    "total_option_pnl_pts": -2565.03,
+    "total_option_pnl_inr": -108412.37,
+    "avg_roi_pct": -7.83,
     "by_index": {
       "Nifty 50": {
-        "trades": 57,
+        "trades": 58,
         "wins": 17,
-        "win_rate_pct": 29.82,
-        "directional_gap_pts": -180.95,
-        "option_pnl_inr": -50931.11,
-        "avg_roi_pct": -10.98
+        "win_rate_pct": 29.31,
+        "directional_gap_pts": -223.35,
+        "option_pnl_inr": -52436.49,
+        "avg_roi_pct": -11.17
       },
       "Bank Nifty": {
-        "trades": 54,
+        "trades": 55,
         "wins": 15,
-        "win_rate_pct": 27.78,
-        "directional_gap_pts": -81.35,
-        "option_pnl_inr": -55663.95,
-        "avg_roi_pct": -4.36
+        "win_rate_pct": 27.27,
+        "directional_gap_pts": -22.0,
+        "option_pnl_inr": -55975.88,
+        "avg_roi_pct": -4.3
       }
     }
   }
