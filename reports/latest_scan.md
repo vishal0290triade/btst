@@ -1,5 +1,5 @@
 ## BTST / STBT Automated Scan Report
-- **Run Time (IST):** `2026-12-29 17:15:44`
+- **Run Time (IST):** `2026-12-29 23:00:39`
 - **India VIX:** `13.10`
 
 | Metric | Nifty 50 (`^NSEI`) | Bank Nifty (`^NSEBANK`) |
@@ -21,7 +21,7 @@
 ---
 
 ## Paper Trading Cumulative Summary
-- **Retained Dataset:** `174` sessions (`174` settled, `0` open) — see [paper_trades.csv](paper_trades.csv) & [paper_trades_summary.md](paper_trades_summary.md)
+- **Retained Dataset:** `176` sessions (`174` settled, `2` open) — see [paper_trades.csv](paper_trades.csv) & [paper_trades_summary.md](paper_trades_summary.md)
 - **Active Trades Taken:** `113` (`32W / 81L`, **28.32%** win rate)
 - **Cumulative Option P&L:** **`₹-108,412.37`** (`-7.83%` avg ROI/trade)
 
@@ -29,6 +29,8 @@
 
 | Date | Index | Score | Structure | Entry Spot | Exit Open | Gap % | Option P&L (INR) | ROI % | Status |
 | :--- | :--- | ---: | :--- | ---: | ---: | ---: | ---: | ---: | :--- |
+| 2026-12-29 | Nifty 50 | +3.9 | Stay in Cash (no directional edge) | 25,274.85 | - | - | - | - | NO_TRADE_OPEN |
+| 2026-12-29 | Bank Nifty | -45.2 | Slightly ITM Put (63700 PE) | 62,849.75 | - | - | - | - | OPEN |
 | 2026-12-28 | Nifty 50 | +45.7 | Bull Call Debit Spread (25400/25650 CE) | 25,390.65 | 25,348.25 | -0.17% | ₹-1,505.38 | -21.96% | LOSS |
 | 2026-12-28 | Bank Nifty | +46.8 | Slightly ITM Call (63000 CE) | 63,391.75 | 63,451.10 | +0.09% | ₹-311.93 | -1.08% | LOSS |
 | 2026-12-24 | Nifty 50 | -61.5 | Slightly ITM Put (25450 PE) | 25,280.40 | 25,280.05 | -0.00% | ₹-4,043.36 | -24.15% | LOSS |
@@ -42,5 +44,3 @@
 | 2026-12-18 | Nifty 50 | -4.6 | Stay in Cash (no directional edge) | 25,728.55 | 25,730.15 | +0.01% | ₹+0.00 | +0.00% | NO_TRADE |
 | 2026-12-18 | Bank Nifty | +48.6 | Bull Call Debit Spread (63900/65300 CE) | 63,909.60 | 63,796.15 | -0.18% | ₹-2,246.03 | -14.06% | LOSS |
 | 2026-12-17 | Nifty 50 | +26.0 | Stay in Cash (no directional edge) | 25,660.25 | 25,709.60 | +0.19% | ₹+0.00 | +0.00% | NO_TRADE |
-| 2026-12-17 | Bank Nifty | +20.7 | Stay in Cash (no directional edge) | 63,579.75 | 63,697.20 | +0.18% | ₹+0.00 | +0.00% | NO_TRADE |
-| 2026-12-16 | Nifty 50 | -69.3 | Slightly ITM Put (25850 PE) | 25,666.70 | 25,596.20 | -0.27% | ₹+2,482.13 | +13.26% | WIN |
