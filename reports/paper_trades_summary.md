@@ -1,22 +1,22 @@
 # BTST / STBT Paper Trading Ledger & Testing Dataset
 
-- **Total Sessions Retained:** `176` (`174` settled, `2` open)
-- **Active Trades Taken (`|Score| >= 30`):** `113` (`32W / 81L`, **28.32%** win rate)
-- **Cumulative Option P&L:** **`₹-108,412.37`** (`-2565.03` option pts | `-7.83%` avg ROI/trade)
+- **Total Sessions Retained:** `176` (`176` settled, `0` open)
+- **Active Trades Taken (`|Score| >= 30`):** `114` (`32W / 82L`, **28.07%** win rate)
+- **Cumulative Option P&L:** **`₹-113,378.24`** (`-2730.56` option pts | `-7.89%` avg ROI/trade)
 
 ## Performance Breakdown by Index
 
 | Index | Lot Size | Trades Taken | Wins | Win Rate | Directional Gap Pts | Avg ROI / Trade | Option P&L (INR) |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Nifty 50 | 75 | 58 | 17 | 29.31% | -223.35 | -11.17% | ₹-52,436.49 |
-| Bank Nifty | 30 | 55 | 15 | 27.27% | -22.00 | -4.30% | ₹-55,975.88 |
+| Bank Nifty | 30 | 56 | 15 | 26.79% | -205.05 | -4.50% | ₹-60,941.75 |
 
 ## Complete Paper Trade Log (Newest First)
 
 | Entry Date | Index | Score | Signal | Structure | Entry Spot | Exit Open | Gap % | Entry Prem | Exit Prem | ROI % | P&L (INR) | Status |
 | :--- | :--- | ---: | :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | :--- |
-| 2026-12-29 (Tue) | Nifty 50 | +3.9 | NO TRADE / NEUTRAL | Stay in Cash (no directional edge) | 25,274.85 | - | - | 0.00 | - | - | - | NO_TRADE_OPEN |
-| 2026-12-29 (Tue) | Bank Nifty | -45.2 | MODERATE STBT (Bearish) | Slightly ITM Put (63700 PE) | 62,849.75 | - | - | 1063.76 | - | - | - | OPEN |
+| 2026-12-29 (Tue) | Nifty 50 | +3.9 | NO TRADE / NEUTRAL | Stay in Cash (no directional edge) | 25,274.85 | 25,322.30 | +0.19% | 0.00 | 0.00 | +0.00% | ₹+0.00 | NO_TRADE |
+| 2026-12-29 (Tue) | Bank Nifty | -45.2 | MODERATE STBT (Bearish) | Slightly ITM Put (63700 PE) | 62,849.75 | 63,032.80 | +0.29% | 1063.76 | 898.23 | -15.56% | ₹-4,965.87 | LOSS |
 | 2026-12-28 (Mon) | Nifty 50 | +45.7 | MODERATE BTST (Bullish) | Bull Call Debit Spread (25400/25650 CE) | 25,390.65 | 25,348.25 | -0.17% | 91.39 | 71.32 | -21.96% | ₹-1,505.38 | LOSS |
 | 2026-12-28 (Mon) | Bank Nifty | +46.8 | MODERATE BTST (Bullish) | Slightly ITM Call (63000 CE) | 63,391.75 | 63,451.10 | +0.09% | 964.28 | 953.88 | -1.08% | ₹-311.93 | LOSS |
 | 2026-12-24 (Thu) | Nifty 50 | -61.5 | STRONG STBT (Bearish) | Slightly ITM Put (25450 PE) | 25,280.40 | 25,280.05 | -0.00% | 223.19 | 169.28 | -24.15% | ₹-4,043.36 | LOSS |
