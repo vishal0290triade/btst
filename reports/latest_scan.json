@@ -1,5 +1,5 @@
 {
-  "generated_at_ist": "2026-12-30T16:52:01.054055+05:30",
+  "generated_at_ist": "2026-12-30T22:46:51.457555+05:30",
   "india_vix": 13.39,
   "indices": {
     "nifty_50": {
@@ -13,7 +13,7 @@
       "sma20": 25647.22,
       "trend": "BELOW 20-DMA",
       "vwap_label": "TWAP",
-      "vwap": 25223.32,
+      "vwap": 25223.35,
       "clv_pct": 10.9,
       "r_intra_pct": -0.96,
       "late_surge_pct": -0.13,
@@ -21,7 +21,7 @@
       "india_vix_entry": 13.39,
       "exhaustion_flag": false,
       "exhaustion_warning": "No",
-      "score": -75.9,
+      "score": -75.8,
       "signal": "STRONG STBT (Bearish)",
       "bias": "BEAR",
       "trade_taken": true,
@@ -81,7 +81,7 @@
       "sma20": 63602.09,
       "trend": "BELOW 20-DMA",
       "vwap_label": "TWAP",
-      "vwap": 62793.37,
+      "vwap": 62793.42,
       "clv_pct": 26.4,
       "r_intra_pct": -0.6,
       "late_surge_pct": 0.0,
@@ -128,9 +128,9 @@
     }
   },
   "paper_trading_stats": {
-    "total_sessions_logged": 176,
+    "total_sessions_logged": 178,
     "settled_sessions": 176,
-    "open_sessions": 0,
+    "open_sessions": 2,
     "active_trades_taken": 114,
     "wins": 32,
     "losses": 82,
