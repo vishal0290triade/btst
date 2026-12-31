@@ -1,36 +1,36 @@
 ## BTST / STBT Automated Scan Report
-- **Run Time (IST):** `2026-12-30 22:46:51`
+- **Run Time (IST):** `2026-12-31 17:10:43`
 - **India VIX:** `13.39`
 
 | Metric | Nifty 50 (`^NSEI`) | Bank Nifty (`^NSEBANK`) |
 | :--- | :--- | :--- |
-| **Session Date** | `2026-12-30` | `2026-12-30` |
-| **Spot / 20-DMA** | `25,078.65` (BELOW 20-DMA: `25,647.22`) | `62,653.45` (BELOW 20-DMA: `63,602.09`) |
-| **Intraday Benchmark** | `25,223.35` (TWAP) | `62,793.42` (TWAP) |
-| **CLV / Day Body / Late Surge** | `10.9%` / `-0.96%` / `-0.13%` | `26.4%` / `-0.60%` / `+0.00%` |
-| **Heavyweight Sync** | `18.4%` | `5.4%` |
-| **BTST Score & Signal** | **`-75.8 / 100`** — STRONG STBT (Bearish) | **`-67.0 / 100`** — STRONG STBT (Bearish) |
-| **Paper Trade Structure** | Slightly ITM Put (25250 PE) (`230.43` pts) | Slightly ITM Put (63500 PE) (`1073.38` pts) |
-| **Stop-Loss** | Break above 3:00-3:30 PM High (25,151.55) | Break above 3:00-3:30 PM High (62,719.80) |
-| **Morning Exit** | Book 50-100% at 9:15-9:20 AM gap-down open | Book 50-100% at 9:15-9:20 AM gap-down open |
+| **Session Date** | `2026-12-31` | `2026-12-31` |
+| **Spot / 20-DMA** | `25,309.90` (BELOW 20-DMA: `25,629.22`) | `62,959.55` (BELOW 20-DMA: `63,560.79`) |
+| **Intraday Benchmark** | `25,143.37` (TWAP) | `62,560.64` (TWAP) |
+| **CLV / Day Body / Late Surge** | `100.0%` / `+0.79%` / `+0.50%` | `100.0%` / `+0.62%` / `+0.47%` |
+| **Heavyweight Sync** | `78.3%` | `78.1%` |
+| **BTST Score & Signal** | **`+51.3 / 100`** — MODERATE BTST (Bullish) | **`+51.2 / 100`** — MODERATE BTST (Bullish) |
+| **Paper Trade Structure** | Bull Call Debit Spread (25300/25550 CE) (`97.94` pts) | Slightly ITM Call (62500 CE) (`1036.89` pts) |
+| **Stop-Loss** | Break below 3:00-3:30 PM Low (25,187.80) | Break below 3:00-3:30 PM Low (62,689.85) |
+| **Morning Exit** | Book 50-100% at 9:15-9:20 AM gap open | Book 50-100% at 9:15-9:20 AM gap open |
 
 ### Heavyweight Constituent CLV Breakdown
-- **Nifty 50:** `HDFCBANK: 4%`, `RELIANCE: 64%`, `ICICIBANK: 0%`, `INFY: 26%`, `TCS: 0%`, `AXISBANK: 35%`, `SBIN: 0%`, `KOTAKBANK: 0%`
-- **Bank Nifty:** `HDFCBANK: 4%`, `ICICIBANK: 0%`, `SBIN: 0%`, `AXISBANK: 35%`, `KOTAKBANK: 0%`
+- **Nifty 50:** `HDFCBANK: 99%`, `RELIANCE: 100%`, `ICICIBANK: 24%`, `INFY: 31%`, `TCS: 100%`, `AXISBANK: 100%`, `SBIN: 100%`, `KOTAKBANK: 100%`
+- **Bank Nifty:** `HDFCBANK: 99%`, `ICICIBANK: 24%`, `SBIN: 100%`, `AXISBANK: 100%`, `KOTAKBANK: 100%`
 
 ---
 
 ## Paper Trading Cumulative Summary
-- **Retained Dataset:** `178` sessions (`176` settled, `2` open) — see [paper_trades.csv](paper_trades.csv) & [paper_trades_summary.md](paper_trades_summary.md)
-- **Active Trades Taken:** `114` (`32W / 82L`, **28.07%** win rate)
-- **Cumulative Option P&L:** **`₹-113,378.24`** (`-7.89%` avg ROI/trade)
+- **Retained Dataset:** `178` sessions (`178` settled, `0` open) — see [paper_trades.csv](paper_trades.csv) & [paper_trades_summary.md](paper_trades_summary.md)
+- **Active Trades Taken:** `116` (`33W / 83L`, **28.45%** win rate)
+- **Cumulative Option P&L:** **`₹-116,291.64`** (`-7.91%` avg ROI/trade)
 
 ### Recent 15 Paper Trades
 
 | Date | Index | Score | Structure | Entry Spot | Exit Open | Gap % | Option P&L (INR) | ROI % | Status |
 | :--- | :--- | ---: | :--- | ---: | ---: | ---: | ---: | ---: | :--- |
-| 2026-12-30 | Nifty 50 | -75.8 | Slightly ITM Put (25250 PE) | 25,078.65 | - | - | - | - | OPEN |
-| 2026-12-30 | Bank Nifty | -67.0 | Slightly ITM Put (63500 PE) | 62,653.45 | - | - | - | - | OPEN |
+| 2026-12-30 | Nifty 50 | -75.8 | Slightly ITM Put (25250 PE) | 25,078.65 | 25,111.85 | +0.13% | ₹-3,183.78 | -18.42% | LOSS |
+| 2026-12-30 | Bank Nifty | -67.0 | Slightly ITM Put (63500 PE) | 62,653.45 | 62,569.85 | -0.13% | ₹+270.38 | +0.84% | WIN |
 | 2026-12-29 | Nifty 50 | +3.9 | Stay in Cash (no directional edge) | 25,274.85 | 25,322.30 | +0.19% | ₹+0.00 | +0.00% | NO_TRADE |
 | 2026-12-29 | Bank Nifty | -45.2 | Slightly ITM Put (63700 PE) | 62,849.75 | 63,032.80 | +0.29% | ₹-4,965.87 | -15.56% | LOSS |
 | 2026-12-28 | Nifty 50 | +45.7 | Bull Call Debit Spread (25400/25650 CE) | 25,390.65 | 25,348.25 | -0.17% | ₹-1,505.38 | -21.96% | LOSS |
