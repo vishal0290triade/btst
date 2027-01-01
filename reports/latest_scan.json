@@ -1,6 +1,6 @@
 {
-  "generated_at_ist": "2027-01-01T23:11:49.443028+05:30",
-  "india_vix": 13.36,
+  "generated_at_ist": "2027-01-02T00:27:35.758293+05:30",
+  "india_vix": 13.37,
   "indices": {
     "nifty_50": {
       "trade_id": "2027-01-01_NIFTY",
@@ -18,7 +18,7 @@
       "r_intra_pct": 0.27,
       "late_surge_pct": 0.01,
       "hw_sync_pct": 51.1,
-      "india_vix_entry": 13.36,
+      "india_vix_entry": 13.37,
       "exhaustion_flag": false,
       "exhaustion_warning": "No",
       "score": -23.3,
@@ -86,7 +86,7 @@
       "r_intra_pct": 0.37,
       "late_surge_pct": 0.1,
       "hw_sync_pct": 43.0,
-      "india_vix_entry": 13.36,
+      "india_vix_entry": 13.37,
       "exhaustion_flag": false,
       "exhaustion_warning": "No",
       "score": 9.1,
