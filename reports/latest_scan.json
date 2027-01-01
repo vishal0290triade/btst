@@ -1,5 +1,5 @@
 {
-  "generated_at_ist": "2027-01-01T17:24:21.692489+05:30",
+  "generated_at_ist": "2027-01-01T23:11:49.443028+05:30",
   "india_vix": 13.36,
   "indices": {
     "nifty_50": {
@@ -13,7 +13,7 @@
       "sma20": 25610.57,
       "trend": "BELOW 20-DMA",
       "vwap_label": "TWAP",
-      "vwap": 25277.64,
+      "vwap": 25277.65,
       "clv_pct": 67.9,
       "r_intra_pct": 0.27,
       "late_surge_pct": 0.01,
@@ -128,9 +128,9 @@
     }
   },
   "paper_trading_stats": {
-    "total_sessions_logged": 180,
+    "total_sessions_logged": 182,
     "settled_sessions": 180,
-    "open_sessions": 0,
+    "open_sessions": 2,
     "active_trades_taken": 118,
     "wins": 33,
     "losses": 85,
